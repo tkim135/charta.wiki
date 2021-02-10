@@ -18,7 +18,7 @@ Most students don’t graduate from college on time; one-third never will. This 
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#database">Database</a></li>
 </ul>
 <h4>
-<a href="https://github.com/StanfordCS194/Team3/wiki/Recommendation-System">Recommendation-System</a>
+<a href="https://github.com/StanfordCS194/Team3/wiki/Recommendation-System">Recommendation System</a>
 </h4>
 </div>
 
