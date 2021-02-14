@@ -1,7 +1,12 @@
-# Welcome to Charta's documentation!
-![Charta Logo](https://github.com/StanfordCS194/Team3/raw/main/Logo.png)
+![Charta Logo](https://github.com/StanfordCS194/Team3/raw/main/Logo.png=250x)      
+*****************************  
+## Chart your path to graduation!  
 
-Most students don’t graduate from college on time; one-third never will. This is an existential crisis to higher education. Moreover, students who don't finish college do not reap the benefits of a degree: a happier, healthier, and wealthier life. We are solving this problem by building a software platform to help students chart their course to graduation and allowing school administrators to identify those at-risk for dropping out. Charta is the perfect tool for students to organize their course plans, foster community with fellow students taking the same classes, and receive recommendations about the best courses suited for them.
+College is a stressful time. Classes are hard, and even harder when you aren't even sure if you're taking the right ones! At Charta, we're working to take some of the stress out of planning your schedule. Our user-friendly design allows students to plan their quarters without hassle, providing recommendations and degree requirement checks along the way. Charta is the perfect tool for students to organize their course plans, foster community with fellow students taking the same classes, and receive recommendations about the best courses suited for them.     
+    
+## Navigating our Documentation
+
+Welcome to the Charta wiki! This page outlines our development process, onboarding guidelines, as well as important details on the technical implementations of Charta. Please explore the links below, and thank you for using Charta!
 
 <h2>Table of Contents</h2>
 <div class="Box-body wiki-custom-sidebar markdown-body">
@@ -22,7 +27,13 @@ Most students don’t graduate from college on time; one-third never will. This 
 </h4>
 </div>
 
+## Contact Us! 
 
+![Charta Team](https://github.com/StanfordCS194/Team3/raw/main/profiles/ChartaTeam.png=250x)  
 
+* ruben1@stanford.edu
+* kendraj@stanford.edu
+* aolawale@stanford.edu
+* tkim6@stanford.edu
 
 
