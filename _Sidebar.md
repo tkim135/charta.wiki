@@ -1,5 +1,6 @@
 <h4><a href="https://github.com/StanfordCS194/Team3/wiki/User-Guide">User Guide</a></h4>
 <h4><a href="https://github.com/StanfordCS194/Team3/wiki/Dev-Env">Dev Environment Setup</a></h4>
+<h4><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process">Design Process</a></h4>
 <h4>
 <a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design">Frontend Design</a>
 </h4>
