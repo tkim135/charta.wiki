@@ -1,5 +1,5 @@
-![Charta Logo](https://github.com/StanfordCS194/Team3/raw/main/Logo.png=250x)      
-*****************************  
+<img src="https://github.com/StanfordCS194/Team3/raw/main/Logo.png" width="300">    
+
 ## Chart your path to graduation!  
 
 College is a stressful time. Classes are hard, and even harder when you aren't even sure if you're taking the right ones! At Charta, we're working to take some of the stress out of planning your schedule. Our user-friendly design allows students to plan their quarters without hassle, providing recommendations and degree requirement checks along the way. Charta is the perfect tool for students to organize their course plans, foster community with fellow students taking the same classes, and receive recommendations about the best courses suited for them.     
@@ -29,7 +29,7 @@ Welcome to the Charta wiki! This page outlines our development process, onboardi
 
 ## Contact Us! 
 
-![Charta Team](https://github.com/StanfordCS194/Team3/raw/main/profiles/ChartaTeam.png=250x)  
+<img src="https://github.com/StanfordCS194/Team3/raw/main/profiles/ChartaTeam.png" width="600">    
 
 * ruben1@stanford.edu
 * kendraj@stanford.edu
