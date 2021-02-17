@@ -8,7 +8,10 @@ All of us decided we'd like to work on a project tackling a problem in education
 
 We created a [questionnaire](https://docs.google.com/forms/d/e/1FAIpQLScrcM64uMHKv6GdfYARyaIn590mK3yIN3br5-pxWQZHG3QjoA/viewform?usp=sf_link) to send out to students in Stanford that asked about their current methods for course planning. We hoped to find information on features that would be helpful in their planning process. 
 
-Our findings showed students tend to use ExploreCourses for finding courses and when they're offered, Carta for checking their reviews, and then use excel create their schedules in excel. When asked "**What is the most frustrating aspect of creating a four-year plan for you?**" multiple students cited having to switch being many platforms, quote one student "**Have to look at many different platforms to get information**".   
+Our findings showed students tend to use ExploreCourses for finding courses and when they're offered, Carta for checking their reviews, and then use excel create their schedules in excel. When asked "**What is the most frustrating aspect of creating a four-year plan for you?**" multiple students cited having to switch between multiple platforms.
+
+- "**Have to look at many different platforms to get information**".   
+- "**It would be great to consolidate and incorporate all the features I get from ExploreCourses, Carta, etc. into this tool so I wouldn't have to bring up as many external tools/windows while editing the plan itself.**"
 
 From this information, we decided we wanted to create a site where all of these features - class lookup, information on when classes are offered, ability to view class reviews, and a simple to use UI to move around classes easily to build up a schedule - could be combined to simplify the process.
 
