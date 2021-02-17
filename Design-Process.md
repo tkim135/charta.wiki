@@ -6,6 +6,15 @@ All of us decided we'd like to work on a project tackling a problem in education
 
 ## Needfinding
 
-We created a [questionnaire](https://docs.google.com/forms/d/e/1FAIpQLScrcM64uMHKv6GdfYARyaIn590mK3yIN3br5-pxWQZHG3QjoA/viewform?usp=sf_link) to send out to students in Stanford that asked about their current methods for course planning. We hoped to find information on features that would be helpful in their planning process. Our findings showed students tend to use ExploreCourses for finding courses and when they're offered, Carta for checking their reviews, and then use excel create their schedules in excel. From this, we decided we wanted to create a site where all of these features could be combined to simplify the process.
+We created a [questionnaire](https://docs.google.com/forms/d/e/1FAIpQLScrcM64uMHKv6GdfYARyaIn590mK3yIN3br5-pxWQZHG3QjoA/viewform?usp=sf_link) to send out to students in Stanford that asked about their current methods for course planning. We hoped to find information on features that would be helpful in their planning process. 
 
-We also found that people struggled sometimes to find classes they'd enjoy, or making sure their classes are fulfilling all their requirements to graduate. Thus, we wanted to create a class recommendation system based on reviews and general degree requirements.
+Our findings showed students tend to use ExploreCourses for finding courses and when they're offered, Carta for checking their reviews, and then use excel create their schedules in excel. When asked "**What is the most frustrating aspect of creating a four-year plan for you?**" multiple students cited having to switch being many platforms, quote one student "**Have to look at many different platforms to get information**".   
+
+From this information, we decided we wanted to create a site where all of these features - class lookup, information on when classes are offered, ability to view class reviews, and a simple to use UI to move around classes easily to build up a schedule - could be combined to simplify the process.
+
+We also found that people struggled sometimes to find classes they'd enjoy, or making sure their classes are fulfilling all their requirements to graduate.
+- **"Too many classes i want to take and don't know which to prioritize"**     
+- **"Messing up the counting of units, not being totally sure if I hit all the requirements."**
+- **"Balancing interests and requirements without taking too many units."**    
+
+Thus, we wanted to create a class recommendation system based on reviews for students to find classes they may find interesting, and also the ability to check your current schedule for fulfilling general degree requirements.
