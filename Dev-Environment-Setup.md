@@ -3,7 +3,7 @@
 * [explorecourses 1.0.6](https://pypi.org/project/explorecourses/)
 * Node.js
 * React
-* Firebase > Need to install Firebase CLI and `pip install firebase-admin`
+* Firebase > Need to install Firebase CLI, `pip install firebase-admin`, and generate a private service account key on Firebase [per step 2 of this Medium article](https://medium.com/@wenxuan0923/upload-data-to-firebase-cloud-firestore-with-10-line-of-python-code-1877690a55c6)
 
 
 # Starting React App
