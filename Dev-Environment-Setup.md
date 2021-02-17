@@ -3,6 +3,8 @@
 * [explorecourses 1.0.6](https://pypi.org/project/explorecourses/)
 * Node.js
 * React
+* Firebase > Need to install Firebase CLI and `pip install firebase-admin`
+
 
 # Starting React App
 
