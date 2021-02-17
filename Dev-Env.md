@@ -1,5 +1,3 @@
-# Dev Environment Setup
-
 ## Starting React App
 
 ### Available Scripts
