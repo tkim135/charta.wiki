@@ -1,5 +1,7 @@
 # Frontend Design  
 
+This is a bird's-eye view of the front end of the app.
+
 ## Logo and Color Palette  
 
 Logo:
@@ -7,4 +9,20 @@ Logo:
 
 Primary color: #6FCF97
 
-## UI
+
+## Landing Page
+
+### Sign In
+
+
+### Sign Up
+
+
+## Home
+
+
+## Settings
+
+
+
+
