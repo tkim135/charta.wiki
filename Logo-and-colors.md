@@ -8,4 +8,4 @@ This is our beloved logo.
 
 ## Colors
 
-The Charta green is #6FCF97
+The Charta green is ![#6FCF97](https://via.placeholder.com/15/f03c15/000000?text=+) `#6FCF97`
