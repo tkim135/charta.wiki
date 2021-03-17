@@ -29,7 +29,10 @@ Welcome to the Charta wiki! This page outlines our development process, onboardi
 <h4>
 <a href="https://github.com/StanfordCS194/Team3/wiki/Recommendation-System">Recommendation System</a>
 </h4>
-<h4><a href="https://github.com/StanfordCS194/Team3/wiki/Models>Models</a></h4>
+
+<h4>
+  <a href="https://github.com/StanfordCS194/Team3/wiki/Models>Models</a>
+</h4>
 </div>
 
 ## Contact Us! 
