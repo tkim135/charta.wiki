@@ -1,8 +1,14 @@
-# Tools
+# Welcome, Fellow Engineer
+
+Charta has a rapidly-expanding engineering team, especially since our IPO. If you're a new hire who is lost and confused, this is the place to start. Below outlines the major technologies and frameworks we use, along with everything you need to get started.
+
+## Tools
 * pip
 * [explorecourses 1.0.6](https://pypi.org/project/explorecourses/)
 * Node.js
-* React
+
+
+### React
 * Firebase > Need to install Firebase CLI, `pip install firebase-admin`, and generate a private service account key on Firebase [per step 2 of this Medium article](https://medium.com/@wenxuan0923/upload-data-to-firebase-cloud-firestore-with-10-line-of-python-code-1877690a55c6)
 
 
