@@ -1,9 +1,4 @@
-# React
-
 Welcome to our React page. Below you will find information on how to run our React app locally. To learn more how React works, you can go <a href="https://reactjs.org/">here</a>.
-
-
-
 
 
 * Firebase > Need to install Firebase CLI, `pip install firebase-admin`, and generate a private service account key on Firebase [per step 2 of this Medium article](https://medium.com/@wenxuan0923/upload-data-to-firebase-cloud-firestore-with-10-line-of-python-code-1877690a55c6)
