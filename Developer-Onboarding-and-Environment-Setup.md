@@ -6,7 +6,7 @@ Charta has been rapidly-expanding our engineering team, especially since our IPO
 
 ### pip
 ### [explorecourses 1.0.6](https://pypi.org/project/explorecourses/)
-### Node.js
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Nodejs">Node.js</a>
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/React">React</a>
 
