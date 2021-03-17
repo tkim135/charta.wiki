@@ -28,5 +28,5 @@ From all of this work, we needed to prioritize certain features and functionalit
 
 ## Feedback
 
-A part of midpoint demo was 
+An important part of the midpoint demo was to receive feedback from our peers. We had a range of comments, ranging from UI/UX feedback to functionality such as the "Study Partners" feature. For our final demo, we incorporated this as much as possible into our app.
 
