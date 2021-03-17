@@ -12,4 +12,7 @@ Charta has a rapidly-expanding engineering team, especially since our IPO. If yo
 ## Documentation
 
 
-<h1></h1>
+<h1>Best Practices</h1>
+
+<h1>Best Practices</h1>
+
