@@ -12,9 +12,9 @@ Charta has a rapidly-expanding engineering team, especially since our IPO. If yo
 * Firebase > Need to install Firebase CLI, `pip install firebase-admin`, and generate a private service account key on Firebase [per step 2 of this Medium article](https://medium.com/@wenxuan0923/upload-data-to-firebase-cloud-firestore-with-10-line-of-python-code-1877690a55c6)
 
 
-# Starting React App
+### Starting React App
 
-## Available Scripts
+### Available Scripts
 
 In the project directory, you can run:
 
