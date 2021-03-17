@@ -2,9 +2,15 @@ Here are the logo and color standards for the Charta app. When developing, pleas
 
 ## Logo
 
-This is our beloved logo. 
+This is our beloved logo with our brandname.
 
 ![Charta Logo](https://github.com/StanfordCS194/Team3/blob/main/Logo.png)
+
+
+Here is our logo without our name:
+
+![Charta Logo](https://github.com/StanfordCS194/Team3/blob/main/charta/src/images/circle194logo.png)
+
 
 ## Colors
 
