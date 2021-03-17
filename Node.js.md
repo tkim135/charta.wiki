@@ -2,7 +2,7 @@ Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. In other
 
 
 ## Setup
-1. If you do not have Node.js installed, you can get it <a href="https://nodejs.org/en/download/"here</a>.
+1. If you do not have Node.js installed, you can get it <a href="https://nodejs.org/en/download/">here</a>.
 
 2. Follow the platform-specific instructions for setting up Node on your machine.
 
