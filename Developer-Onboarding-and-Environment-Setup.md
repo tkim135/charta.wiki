@@ -4,10 +4,11 @@ Charta has been rapidly-expanding our engineering team, especially since our IPO
 
 ## Tools
 
-### pip
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Pip">pip</a>
 ### [explorecourses 1.0.6](https://pypi.org/project/explorecourses/)
-### <a href="https://github.com/StanfordCS194/Team3/wiki/Nodejs">Node.js</a>
-
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Node.js">Node.js</a>
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Git">Git</a>
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Firebase">Firebase</a>
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/React">React</a>
 
 ## Documentation
