@@ -21,3 +21,7 @@ We also found that people struggled sometimes to find classes they'd enjoy, or m
 - **"Balancing interests and requirements without taking too many units."**    
 
 Thus, we wanted to create a class recommendation system based on reviews for students to find classes they may find interesting, and also the ability to check your current schedule for fulfilling general degree requirements.
+
+## Translating into code
+
+From all of this work, we needed to prioritize certain features and functionality, as we had deadlines (the midpoint demo and final demo). We identified "base goals" — features that were core to our app and needed to be finished by the final demo — and "stretch goals" — features that  were nice to have, but not strictly necessary. We did this as we wanted to make sure we had everything done by the deadlines but still had challenged ourselves.
