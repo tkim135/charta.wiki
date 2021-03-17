@@ -1,4 +1,4 @@
-# Welcome, Fellow Engineer
+# How do you do, fellow engineer?
 
 Charta has a rapidly-expanding engineering team, especially since our IPO. If you're a new hire who is lost and confused, this is the place to start. Below outlines the major technologies and frameworks we use, along with everything you need to get started.
 
