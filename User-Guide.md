@@ -6,3 +6,4 @@ Once you go to our homepage at https://charta-14a8f.web.app, you will be greeted
 
 
 
+![Landing page](https://github.com/StanfordCS194/Team3/blob/main/wiki/Landing.png)
