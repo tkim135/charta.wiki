@@ -9,4 +9,4 @@ Charta has a rapidly-expanding engineering team, especially since our IPO. If yo
 
 
 
-### Documentation
+## Documentation
