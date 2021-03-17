@@ -1,2 +1,18 @@
-On this page, you will learn about the models we us
+Here you can find info about the models we use at Charta.
+
+## Classes
+
+User Course
+
+This model describes a `User Course`, i.e., a class that a user enrolls in or plans to enroll in. This is distinct from a `Course`.
+
+Course
+
+This model describes a "Course", i.e., the representation of a class in our database. Two users may have the same `Course` (e.g., CS194W), but different `UserCourses` (one could be taking the course `C/NC`, while the other for a letter grade).
+
+
+## Users
+
+
+## Recommenations
 
