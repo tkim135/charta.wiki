@@ -14,5 +14,10 @@ Charta has a rapidly-expanding engineering team, especially since our IPO. If yo
 
 <h1>Best Practices</h1>
 
-<h1>Best Practices</h1>
+<h1>Frontend Design Template</h1>
+
+<h1>API Design Template</h1>
+
+
+<h1>DB Design Template</h1>
 
