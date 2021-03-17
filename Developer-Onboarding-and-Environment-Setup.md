@@ -14,10 +14,10 @@ Charta has a rapidly-expanding engineering team, especially since our IPO. If yo
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Best-Practices">Best Practices</a>
 
-<a>Frontend Design Template</a>
+### <a>Frontend Design Template</a>
 
-<a>API Design Template</a>
+### <a>API Design Template</a>
 
 
-<a>DB Design Template</a>
+### <a>DB Design Template</a>
 
