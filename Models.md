@@ -16,5 +16,5 @@ This model describes a `Course`, i.e., the representation of a class in our data
 
 This model describes a `User`, i.e., the representation of a user in our database. 
 
-## Recommenations
+## Recommendations
 
