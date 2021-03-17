@@ -7,7 +7,7 @@ In our early days, Charta did not have documentation. But now, as a billion-doll
 - Sharing is caring: do not use "I" or "my", use "we"
 - Document with a purpose. Pretend you are leaving Charta the next day and someone needs to understand your code without asking you questions.
 - Have a friend (or two if you have that many) read your draft. We do not like typos!
-- Use emojis only when strictly necessary (😉) 
+- Use emojis only when strictly necessary 😉
 - Write the documentation for a really smart dog 
 - Avoid acronym, except when well-known and/or cool (i.e., "ACDC")
 
