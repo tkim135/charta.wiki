@@ -14,10 +14,16 @@ Charta has a rapidly-expanding engineering team, especially since our IPO. If yo
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Best-Practices">Best Practices</a>
 
+Standards to follow if you have the misfortune of writing documentation.
+
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design-Template">Frontend Design Template</a>
+
+A template documenting a frontend component.
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/API-Design-Template">API Design Template</a>
 
+A template for documenting an API endpoint.
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/DB-Design-Template">DB Design Template</a>
 
+A template for documenting a database resource.
