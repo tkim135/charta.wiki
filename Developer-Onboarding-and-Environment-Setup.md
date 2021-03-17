@@ -12,7 +12,7 @@ Charta has a rapidly-expanding engineering team, especially since our IPO. If yo
 ## Documentation
 
 
-<a href="https://github.com/StanfordCS194/Team3/wiki/Best-Practices">Best Practices</a>
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Best-Practices">Best Practices</a>
 
 <a>Frontend Design Template</a>
 
