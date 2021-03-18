@@ -1,10 +1,11 @@
 # Backend Design
 On this page, you will find an overview of the choices we made in our backend code that power our code behind the scenes.
-## Authentication
 
 ## Course Data Scraper
 
-## Key Website Features
+## APIs
+
+### User Authentication
 
 ### Requirements Checker
 
