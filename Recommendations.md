@@ -6,7 +6,7 @@ This is the page where users can find recommendations based on keywords, terms, 
 <img src="https://github.com/StanfordCS194/Team3/raw/main/wiki/courserecommendations.png">
 
 # Functionality 
-There are two main ways to interact with this page
+There are two main ways to interact with this page.
 * Users can enter keywords in the search bar to search for keywords regarding the class(es) that interest them 
 * Users can select the terms, GERs, and/or units that they desire via the checkboxes on the right. These parameters persists between searches until the user deselects them
 
