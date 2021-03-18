@@ -13,10 +13,7 @@ After courses and quarters have been added, user planners and courses will show 
 
 ## Functionality
 Users can perform the following actions on this page
-* Add a quarter: Clicking the 'Add a quarter' page will bring up a tile where users can select the term and year for the quarter. On completion, the quarter is added to the planner and is displayed on the main page
-*  Delete a quarter: Clicking the small "x" on the top left of each quarter tile will lead to the quarter being deleted permanently. The database for the user will also be updated.
-* Add a course: 
-* Delete a course: 
-* View WAYS requirements
+* Edit the planner
 * Navigate to the recommendations page
 * Search for a course and navigate to the search results page
+* View WAYS requirements along with needed units 
