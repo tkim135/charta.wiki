@@ -33,7 +33,7 @@ After signing in or signing up, this is the page users are directed to.
 
 This is a component in the Home page where users can add classes to quarters.
 
-### <a href="https://github.com/StanfordCS194/Team3/wiki/Main-Course-Card">Main Course Card</a>
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Results">Search Results</a>
 This is the first result that you get when searching a course -- it is the main screen with the card of the course in the middle.
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Requirements-Checker">Requirements Checker</a>
