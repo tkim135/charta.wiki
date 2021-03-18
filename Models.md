@@ -18,7 +18,7 @@ This model describes a `User`, i.e., the representation of a user in our databas
 
 ## Recommendations 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#recommendations"> Generate Recommendations </a>
-Represents an instance of our recommender cloud function. This is used to pass data between the recommendation front-end and the back-end. It also handles parsing the data passed to the recommender and forwards it to the classes database. Read []here to find out more.
+Represents an instance of our recommender cloud function. This is used to pass data between the recommendation front-end and the back-end. It also handles parsing the data passed to the recommender and forwards it to the classes database. Read [here] (https://github.com/StanfordCS194/Team3/wiki/Backend-Design#recommendations) to find out more.
 
 
 
