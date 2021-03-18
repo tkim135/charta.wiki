@@ -1,4 +1,13 @@
-Allowing users to create and save their academic plan without anyone else looking is central to Charta. Thus, user data and authentication is critical. Firebase has a built-in library for <a href="https://firebase.google.com/docs/auth">user authentication</a>.
+Allowing users to create and save their academic plan without anyone else looking is central to Charta. Thus, user data and authentication is critical. Firebase has a built-in library for <a href="https://firebase.google.com/docs/auth">user authentication</a>, which we use.
+
+
+
+
+
+
+
+
+
 
 
 
