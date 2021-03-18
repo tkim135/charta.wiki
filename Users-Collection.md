@@ -1,4 +1,4 @@
-Pictured below is the _users_ collection, and the collection is split into unique hashes (ex. "C8zXI...") that Firebase calls **documents**, or units of data. In our case, each document is an individual user, and the unique hash is the key to the user's data. The reason that these 6-digit course IDs are our unique identifiers instead of, say, class codes (i.e. "CS 106A") is that many courses are cross-listed and would therefore be repeated in our database if we were to store every class code as an individual document.
+Pictured below is the _users_ collection, and the collection is split into unique hashes (ex. "C8zXI...") that Firebase calls **documents**, or units of data. In our case, each document is an individual user, and the unique hash is the key to the user's data.
 
 <img src="https://github.com/StanfordCS194/Team3/raw/main/wiki/Firebase_user.png">
 
