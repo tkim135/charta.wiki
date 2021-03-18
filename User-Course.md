@@ -1,8 +1,6 @@
-Why do we need a `User Course` and a `Course`? 
+A `UserCourse` represents a course a student has taken or will take. Why do we need a `UserCourse` and a `Course`? Two users may be in the same course (e.g., `CS 194W`), but if one is taking it credit/no credit and the other for a letter grade, they have different `UserCourses`. 
 
-
-
-
+The courses that a student has enrolled in/will enroll in are stored as a part of their user data in the Firebase database. Planning courses is a core feature of Charta; thus, `UserCourse` is one of the most important models in our code.
 
 Below is class definition for `UserCourse`, as found in `charta/components/data/usercourse.tsx`.
 
