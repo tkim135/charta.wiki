@@ -10,7 +10,7 @@ On this page, you will find an overview of the choices we made in our backend co
 ### Requirements Checker (KENDRA)
 
 ### Recommendations (ABI)
-
+We use [firebase cloud functions](https://firebase.google.com/docs/functions)
 ### Planner (RUBEN)
 
 ### Search Function (TONY)
