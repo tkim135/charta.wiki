@@ -12,7 +12,7 @@ On this page, you will find an overview of the choices we made in our backend co
 ### Recommendations (ABI)
 We use [firebase cloud functions](https://firebase.google.com/docs/functions) to query the database and handle parameters passed in by users via the recommendations front-end. 
 
-<img src="https://github.com/StanfordCS194/Team3/raw/main/wiki/recommendatonPage.png">
+<img src="https://github.com/StanfordCS194/Team3/raw/main/wiki/recommendationPage.png">
 
 ### Planner (RUBEN)
 
