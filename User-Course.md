@@ -7,7 +7,7 @@ Why do we need a `User Course` and a `Course`?
 Below is class definition for `UserCourse`, as found in `charta/components/data/usercourse.tsx`.
 
 
-``
+```javascript
 class UserCourse {
     code: string;
     reason: string;
@@ -29,4 +29,4 @@ class UserCourse {
         this.id = id;
     }
 
-}``
+}```
