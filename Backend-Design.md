@@ -16,6 +16,9 @@ We use [firebase cloud functions](https://firebase.google.com/docs/functions) as
 
 We internally store a cache mapping each unique word in the course descriptions for all courses to the database document IDs in which said word appears (an example entry would look something like this: {..."physics": [Document 1, Document 4, Document 7]...}. When keywords are passed, we access the cache and perform a substring search to first filter to the N-most relevant documents and then query the database on these document IDs. This greatly speeds up the query process. 
 
+<img src="https://github.com/StanfordCS194/Team3/raw/main/wiki/recommender_data_flow.png">
+
+
 ### Planner (RUBEN)
 
 ### Search Function (TONY)
