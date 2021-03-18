@@ -9,7 +9,7 @@ In our early days, Charta did not have documentation. But now, as a billion-doll
 - Have a friend (or two if you have that many) read your draft. We do not like typos!
 - Use emojis only when strictly necessary 😉
 - Write the documentation for a really smart dog 
-- Avoid acronym, except when well-known and/or cool (i.e., "ACDC")
+- Avoid acronyms, except when well-known and/or cool (i.e., "ACDC")
 
 
 ## Documentation Pages
