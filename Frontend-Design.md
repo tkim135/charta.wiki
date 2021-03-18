@@ -9,9 +9,9 @@ This is a bird's-eye view of the front end of the app.
 ## User Authentication
 
 
-### <a href="">Landing Page</a>
-### <a href="">Sign In</a>
-### <a href="">Sign Up</a>
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Landing">Landing Page</a>
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Sign-In">Sign In</a>
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Sign-Up">Sign Up</a>
 
 
 ## Courses
