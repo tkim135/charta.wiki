@@ -5,15 +5,15 @@ On this page, you will find an overview of the choices we made in our backend co
 
 ## APIs
 
-### User Authentication
+### User Authentication (RUBEN)
 
-### Requirements Checker
+### Requirements Checker (KENDRA)
 
-### Recommendations
+### Recommendations (ABI)
 
-### Planner
+### Planner (RUBEN)
 
-### Search Function
+### Search Function (TONY)
 
 ## Database
 
