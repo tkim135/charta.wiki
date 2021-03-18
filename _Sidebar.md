@@ -16,7 +16,7 @@
 </h4>
 <ul>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#authentication">Authentication</a></li>
-<li><a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#requirement-checking">Requirement Checking</a></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#requirements-checker">Requirements Checker</a></li>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#database">Database</a></li>
 </ul>
 <h4>
