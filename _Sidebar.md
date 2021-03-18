@@ -5,6 +5,12 @@
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Developer-Onboarding-and-Environment-Setup#documentation">Documentation</a></li>
 </ul>
 <h4><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process">Design Process</a></h4>
+<ul>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process">Brainstorming</li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process"></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process"></li>
+</ul>
+
 <h4>
 <a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design">Frontend Design</a>
 </h4>
