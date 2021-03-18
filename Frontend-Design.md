@@ -34,5 +34,6 @@ This is a bird's-eye view of the front end of the app.
 ## Search Results
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Main-Course-Card">Main Course Card</a>
+This is the first result that you get when searching a course -- it is the main screen with the card of the course in the middle.
 
 
