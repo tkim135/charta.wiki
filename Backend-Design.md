@@ -2,11 +2,13 @@
 On this page, you will find an overview of the choices we made in our backend code that power our code behind the scenes.
 ## Authentication
 
-## Requirements Checker
-
 ## Course Data Scraper
 
-## Search Function
+## Key Website Features
+
+### Requirements Checker
+
+### Search Function
 
 ## Database
 
