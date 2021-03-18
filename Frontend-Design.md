@@ -4,7 +4,7 @@ This is a bird's-eye view of the front end of the app.
 
 ## Theme
 
-### <a href="">Logo and Color Palette</a>
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Logo-and-colors">Logo and Color Palette</a>
 
 This is the page where you can learn how we make the Charta UI look so good.
 
