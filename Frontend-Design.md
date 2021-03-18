@@ -30,12 +30,14 @@ This is the first result that you get when searching a course -- it is the main 
 
 ### Recommendations
 
-## Search Results
+### Search Results
+
+###  Study Groups
 
 ## Account
 
 ### Settings
-###  Study Groups
+
 
 
 
