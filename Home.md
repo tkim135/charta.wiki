@@ -22,6 +22,10 @@ Welcome to the Charta wiki! This page outlines our development process, onboardi
 </h4>
 <ul>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Logo-and-colors">Logos and Colors</a></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design#user-authentication">User Authentication</a></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Logo-and-colors">Logos and Colors</a></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Logo-and-colors">Logos and Colors</a></li>
+
 </ul>
 <h4>
 <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design">Backend Design</a>
