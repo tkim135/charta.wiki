@@ -7,4 +7,6 @@ Within each document, we have the **fields** that we keep for every user.
 * `firstName` (string): the name that user enters at the Sign-Up page
 * `quarters` (list of strings): the years+quarters the user has entered in their planner so far
 
-For every quarter in `quarters`
+For every quarter in `quarters`, there's a corresponding **collection** that has a list of classes as **documents** within.
+
+<img src="https://github.com/StanfordCS194/Team3/raw/main/wiki/Firebase_usercourse.png">
