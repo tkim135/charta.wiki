@@ -35,6 +35,7 @@ Welcome to the Charta wiki! This page outlines our development process, onboardi
 </h4>
 <ul>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Models#classes">Classes</a></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Models#users">Users</a></li>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Models#recommendations">Recommendations</a></li>
 </ul>
 </div>
