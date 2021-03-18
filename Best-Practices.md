@@ -13,3 +13,26 @@ In our early days, Charta did not have documentation. But now, as a billion-doll
 
 
 ## Documentation Pages
+
+In the frontend design subsection of the Wiki, there are three types of pages: User Authentication, Courses, and Account (ignoring the Theme page).
+
+-
+
+-
+
+-
+
+## Creating a User Authentication Page
+
+
+## Creating a Course Page
+
+## Creating an Account Page
+
+## Deleting a Page
+
+1. If you did not create the page, you must get approval before deleting the page. If the page is a page you created, there is no need for approval.
+2. Select the "Delete Page" button in the top right.
+3. Remove any links and references to the page in the Wiki.
+
+
