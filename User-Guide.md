@@ -1,4 +1,4 @@
-Hey 👋 We've outlined all of our awesome features here so you can get the best Charta experience (and, by extension, college)!
+Hey 👋  We've outlined all of our awesome features here so you can get the best Charta experience (and, by extension, college)!
 
 # Landing 
 
