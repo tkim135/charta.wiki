@@ -23,7 +23,7 @@ Welcome to the Charta wiki! This page outlines our development process, onboardi
 <ul>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design#theme">Theme</a></li>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design#user-authentication">User Authentication</a></li>
-<li><a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design#classes">Classes</a></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design#courses">Courses</a></li>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design#account">Account</a></li>
 </ul>
 <h4>
@@ -37,7 +37,7 @@ Welcome to the Charta wiki! This page outlines our development process, onboardi
 <a href="https://github.com/StanfordCS194/Team3/wiki/Models">Models</a>
 </h4>
 <ul>
-<li><a href="https://github.com/StanfordCS194/Team3/wiki/Models#courses">Courses</a></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Models#classes">Classes</a></li>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Models#users">Users</a></li>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Models#recommendations">Recommendations</a></li>
 </ul>
