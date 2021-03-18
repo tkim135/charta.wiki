@@ -1,6 +1,8 @@
+This is the main screen of any search result for a class.
+
 ![](https://github.com/StanfordCS194/Team3/blob/main/wiki/searchcourse.png)
 
-The main screen of search results. The most prominent feature is the course card, inside of which there are 3 tasks you can take.
+The most prominent feature is the course card, inside of which there are 3 tasks you can take.
 
 * You can click on the arrow on the right side of the `Terms Offered` box to expand or minimize the list of the course's offered terms.
 * You can click on the `Find Study Groups` button to be redirected to the corresponding `/studygroups` page.
