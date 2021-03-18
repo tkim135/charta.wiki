@@ -20,8 +20,18 @@ This is a bird's-eye view of the front end of the app.
 
 ## Home
 
+### Planner
+### Requirements Checker
+### Search Bar
+
 
 ## Settings
+
+
+## Study Groups
+
+
+## Search Results
 
 
 
