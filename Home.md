@@ -25,7 +25,6 @@ Welcome to the Charta wiki! This page outlines our development process, onboardi
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design#user-authentication">User Authentication</a></li>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design#courses">Courses</a></li>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design#account">Account</a></li>
-
 </ul>
 <h4>
 <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design">Backend Design</a>
