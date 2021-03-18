@@ -4,9 +4,9 @@ This is a bird's-eye view of the front end of the app.
 
 ## Theme
 
-<a href="">Logo and Color Palette</a>
+### <a href="">Logo and Color Palette</a>
 
-User Authentication
+##User Authentication
 
 
 ### <a href="">Landing Page</a>
