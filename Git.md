@@ -16,4 +16,6 @@ Great! You can now access the repository after you set up git.
 2. Clone/download the repository by using `git clone https://github.com/StanfordCS194/Team3.git` in your terminal. If you have an SSH key configured, you can use `git clone git@github.com:StanfordCS194/Team3.git` in your terminal. You're all set to begin work on this repository!
 
 
+** NOTE: You can never commit straight to main; you must always create PRs from another branch. The only exception (even then, a strong MAYBE) is when you are adding images for the Wiki page.**
+
 # TODO: Fill out next steps
