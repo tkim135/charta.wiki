@@ -6,34 +6,36 @@ This is a bird's-eye view of the front end of the app.
 
 <a href="">Logo and Color Palette</a>
 
-
-## Landing Page
-
-<a href="">Landing Page</a>
+User Authentication
 
 
-## Sign In
+### <a href="">Landing Page</a>
+### <a href="">Sign In</a>
+### <a href="">Sign Up</a>
 
 
-## Sign Up
+## Courses
 
-
-## Home
+### Home 
 
 ### Planner
-### Requirements Checker
-### Search Bar
-
-
-## Settings
-
-
-## Study Groups
-
-
-## Search Results
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Main-Course-Card">Main Course Card</a>
 This is the first result that you get when searching a course -- it is the main screen with the card of the course in the middle.
+
+
+### Requirements Checker
+
+### Search Bar
+
+### Recommendations
+
+## Search Results
+
+## Account
+
+### Settings
+###  Study Groups
+
 
 
