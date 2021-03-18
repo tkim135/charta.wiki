@@ -6,9 +6,10 @@
 </ul>
 <h4><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process">Design Process</a></h4>
 <ul>
-<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process">Brainstorming</li>
-<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process"></li>
-<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process"></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process#Brainstorming">Brainstorming</li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process#Needfinding">Need finding</li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Processs#translating-into-code">Translating into code</li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process#Feedback">Feedback</li>
 </ul>
 
 <h4>
