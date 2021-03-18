@@ -9,7 +9,7 @@ Reading or editing the Charta repository requires permissions, which you already
 Great! You can now access the repository after you set up git.
 
 1. Install git on your machine
-- Mac OS X users should run brew install git inside a terminal shell.
-- Windows users should download Git here to use Git Bash. Alternatively, Windows users with WSL may opt to follow the Linux step below from within the WSL shell.
-- Linux users should run sudo apt-get update and sudo apt-get install git from within the shell.
+- Mac OS X: `brew install git`
+- Windows:
+- Linux: if you're using Linux, you already use Git (if 
 
