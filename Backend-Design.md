@@ -1,8 +1,10 @@
-# Authentication
+## Authentication
 
-# Requirement Checking
+## Requirement Checking
 
-# Database
+## How was the data scraped?
+
+## Database
 
 Our database is made using [Firebase](https://firebase.google.com/?gclid=Cj0KCQiA962BBhCzARIsAIpWEL0mjtFgaIvxcyeO7ZYwHgR8yGXEz84F3QR7-Khr0fsXnUfZ-SdqA9oaAl04EALw_wcB) to collect and save users' schedules.
 
