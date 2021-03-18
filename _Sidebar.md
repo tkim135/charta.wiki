@@ -8,7 +8,7 @@
 <ul>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process#Brainstorming">Brainstorming</li>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process#Needfinding">Need finding</li>
-<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Processs#Translating-into-code">Translating into code</li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Processs#Needfinding">Translating into code</li>
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process#Feedback">Feedback</li>
 </ul>
 
