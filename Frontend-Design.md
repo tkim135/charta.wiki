@@ -16,27 +16,27 @@ This is a bird's-eye view of the front end of the app.
 
 ## Courses
 
-### Home 
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Home-Page">Home</a>
 
-### Planner
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Planner">Planner</a>
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Main-Course-Card">Main Course Card</a>
 This is the first result that you get when searching a course -- it is the main screen with the card of the course in the middle.
 
 
-### Requirements Checker
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Requirements-Checker">Requirements Checker</a>
 
-### Search Bar
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Bar">Search Bar</a>
 
-### Recommendations
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Recommendations">Recommendations</a>
 
-### Search Results
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Results">Search Results</a>
 
-###  Study Groups
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Study-Groups">Study Groups</a>
 
 ## Account
 
-### Settings
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Settings">Settings</a>
 
 
 
