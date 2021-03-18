@@ -17,4 +17,8 @@ This model describes a `Course`, i.e., the representation of a class in our data
 This model describes a `User`, i.e., the representation of a user in our database. 
 
 ## Recommendations 
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#recommendations"> Generate Recommendations </a>
+
+
+
 
