@@ -1,0 +1,1 @@
+![](https://github.com/StanfordCS194/Team3/blob/main/wiki/searchcourse.png)
