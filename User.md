@@ -1,1 +1,6 @@
-user
+Allowing users to create and save their academic plan without anyone else looking is central to Charta. Thus, user data and authentication is critical. Firebase has a built-in library for <a href="https://firebase.google.com/docs/auth">user authentication</a>.
+
+
+
+
+To learn more, see the <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#database">Database</a> page.
