@@ -1,0 +1,1 @@
+This where the user can see study groups
