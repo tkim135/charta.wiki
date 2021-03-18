@@ -9,6 +9,8 @@ Reading or editing the Charta repository requires permissions, which you already
 Great! You can now access the repository after you set up git.
 
 1. Install git on your machine
-- Mac OS X: If you have `brew` installed, you can `brew install git`. Otherwise, download <a href="https://brew.sh/">brew</a> first.
+- Mac OS X: If you have `brew` installed, you can `brew install git` in your terminal. Otherwise, download <a href="https://brew.sh/">brew</a> first.
 - Windows: <a href="https://git-scm.com/download/win">Download Git here</a>
-- Linux: If you are on a Fedora, try `sudo dnf install git-all`. If you are on a Debian-based distribution such as Ubuntu, try `sudo apt install git-all`.
+- Linux: If you are on a Fedora, try `sudo dnf install git-all` in your terminal. If you are on a Debian-based distribution such as Ubuntu, try `sudo apt install git-all` in your terminal.
+
+2. Clone/download the repository by using `git clone https://github.com/StanfordCS194/Team3.git` in your terminal. If you have an SSH key configured, you can use `git clone git@github.com:StanfordCS194/Team3.git` in your terminal. You're all set to begin work on this repository!
