@@ -15,3 +15,6 @@ This model describes a `Course`, i.e., the representation of a class in our data
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/User">User</a>
 
 This model describes a `User`, i.e., the representation of a user in our database. 
+
+##Recommendations 
+
