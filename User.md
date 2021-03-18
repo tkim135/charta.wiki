@@ -12,4 +12,4 @@ Allowing users to create and save their academic plan without anyone else lookin
 
 
 
-To learn more, see the <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#database">Database</a> page.
+To learn more, see the <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#database">Database</a> page, or specifically the <a href="https://github.com/StanfordCS194/Team3/wiki/Users-Collection">Users Collection</a> sub-page within.
