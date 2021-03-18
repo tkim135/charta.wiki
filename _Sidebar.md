@@ -20,8 +20,10 @@
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#database">Database</a></li>
 </ul>
 <h4>
-<a href="https://github.com/StanfordCS194/Team3/wiki/Recommendation-System">Recommendation System</a>
-</h4>
-<h4>
 <a href="https://github.com/StanfordCS194/Team3/wiki/Models">Models</a>
 </h4>
+<ul>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Models#courses">Courses</a></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Models#users">Users</a></li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Models#recommendations">Recommendations</a></li>
+</ul>
