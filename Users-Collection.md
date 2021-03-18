@@ -11,3 +11,4 @@ For every quarter in `quarters`, there's a corresponding **collection** that has
 
 <img src="https://github.com/StanfordCS194/Team3/raw/main/wiki/Firebase_usercourse.png">
 
+In this case, the user has added MUSIC 101 to the Spring 2019 quarter in their planner, and the **fields** within the user's course document are similar to what we saw in the <a href="https://github.com/StanfordCS194/Team3/wiki/Classes-Collection>classes collection</a>, but slightly different.
