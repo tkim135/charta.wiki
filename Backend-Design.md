@@ -10,7 +10,8 @@ On this page, you will find an overview of the choices we made in our backend co
 ### Requirements Checker (KENDRA)
 
 ### Recommendations (ABI)
-We use [firebase cloud functions](https://firebase.google.com/docs/functions) to query the database and handle parameters passed in by users. These parameters are passed in via the recommendation front-end page
+We use [firebase cloud functions](https://firebase.google.com/docs/functions) to query the database and handle parameters passed in by users via the recommendations front-end. 
+
 
 ### Planner (RUBEN)
 
