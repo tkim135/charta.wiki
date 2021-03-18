@@ -2,22 +2,6 @@
 
 To get started with Firebase, you need a Google account. To access the Charta Firebase console, you must be added by someone on the team. 
 
+When you add Firebase to a React app (using `firebase init`), a few files are created, depending on which Firebase products you are using (e.g., hosting, database, functions). To get started with our app, you do not need to run `firebase init`, this has already been done. 
 
-
-
-```javascript
-
-import 'firebase/firestore';
-
-const firebaseConfig = {
-    apiKey: "AIzaSyDOPu_apH2kYsTUJta6nEWwcNzSRQ2SPQk",
-    authDomain: "charta-14a8f.firebaseapp.com",
-    projectId: "charta-14a8f",
-    storageBucket: "charta-14a8f.appspot.com",
-    messagingSenderId: "284451429792",
-    appId: "1:284451429792:web:49347e70c72d2e06a098c5",
-    measurementId: "G-TTG57Q09ZF"
-};
-
-// Initialize Firebase
-firebase.initializeApp(firebaseConfig);
+If you need to deploy the Charta to production, you must be signed in with your Google account, have the firebase terminal client, and have the proper permissions. For more info, go <a href="https://firebase.google.com/docs/hosting/quickstart">here</a>.
