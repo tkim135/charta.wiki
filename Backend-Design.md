@@ -8,6 +8,8 @@ On this page, you will find an overview of the choices we made in our backend co
 
 ### Requirements Checker
 
+### Planner
+
 ### Search Function
 
 ## Database
