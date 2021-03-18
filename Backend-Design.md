@@ -2,7 +2,7 @@
 On this page, you will find an overview of the choices we made in our backend code that power our code behind the scenes.
 ## Authentication
 
-## Requirement Checking
+## Requirements Checker
 
 ## How was the data scraped?
 
