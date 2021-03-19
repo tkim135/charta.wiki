@@ -70,7 +70,7 @@ This adds a class (e.g., CS 194W) to a quarter in a user's academic schedule (pl
 
 [addCourse()](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/quarter.tsx#L197)
 
-And here is the relevant code chunk.
+And here is the relevant code chunk in `addCourse()`
 
 ```javascript
 
@@ -99,7 +99,7 @@ This removes a class (e.g., CS 194W) in a quarter in a user's academic schedule 
 
 [deleteCourse()](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/quarter.tsx#L261)
 
-And here is the relevant code.
+And here is the relevant code chunk in `deleteCourse()`.
 
 ```javascript
  
