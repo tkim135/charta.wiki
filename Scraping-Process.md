@@ -24,6 +24,9 @@ The list of class codes and terms are updated every time the class is seen again
 ## classes_api/course_id_based.yaml
 The output file from running the `get_class_data.py` script above.
 
+## classes_api/convert_to_json.py
+A python script to convert a YAML file to a JSON file if needed, but was ultimately not necessary in our flow of execution.
+
 # Uploading the data
 We use the <a href="https://github.com/StanfordCS194/Team3/wiki/Firebase">Firebase API</a> to upload the outputted YAML file from the previous step.
 ## classes_api/upload_to_firebase.py
