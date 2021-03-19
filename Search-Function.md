@@ -12,5 +12,4 @@ interface SearchBarState {
 
 Initially in the constructor, the three variables are set to `{open: false, suggestions: [], query: ''}`.
 
-## ```javascript 
-private convertCourseCodeFormat(value: string)```
+## `private convertCourseCodeFormat(value: string)`
