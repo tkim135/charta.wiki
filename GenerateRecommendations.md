@@ -6,7 +6,7 @@ Below is the function definition for `generateRecommendations`, as found in `/fu
 exports.recommendation = functions.https.onCall((data, context) => {
 ...
 }
-
+```
 To debug, running `firebase functions:shell` will start the function locally. The input data's parameters are as follows: 
 * `terms: Array<string>`
 * `units: Array<Number>`
