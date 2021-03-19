@@ -1,12 +1,12 @@
 # Search Function (src/components/searchbar.tsx)
 
-Four variables are kept as part of the search bar's state.
+Three variables are useful for maintaining the search bar's state.
 ```javascript
 interface SearchBarState {
-    loading: boolean,
-    open: boolean,
-    suggestions: Array<Course>,
-    query: string
+    open: boolean, // whether the user has clicked or is typing in the searchbar
+    suggestions: Array<Course>, // array of matches with the user's query
+    query: string // user's query
 }
 ```
 
+Initially in the constructor, the three variables are set to `{open: false, suggestions: [], query: ''}`.
