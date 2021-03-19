@@ -16,4 +16,4 @@ Users can perform the following actions on this page
 * Edit the planner to add/remove quarters and courses
 * Navigate to the recommendations page by clicking the `Generate Recommendations` button
 * Search for a course and navigate to the search results page
-* View WAYS requirements along with needed units by clicking on the `Check General Requirements Still Needed`
+* View WAYS requirements along with needed units by clicking on the `Check General Requirements Still Needed` button
