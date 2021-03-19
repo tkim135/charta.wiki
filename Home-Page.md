@@ -12,8 +12,10 @@ After courses and quarters have been added, user planners and courses will show 
 
 
 ## Functionality
-Users can perform the following actions on this page
-* Edit the planner to add/remove quarters and courses
-* Navigate to the recommendations page by clicking the `Generate Recommendations` button
-* Search for a course and navigate to the search results page
-* View WAYS requirements along with needed units by clicking on the `Check General Requirements Still Needed` button
+
+|Field/Button/View              |Purpose                                                              |Data|
+|-------------------------------|---------------------------------------------------------------------|----|
+|Planner           |User can edit the planner to add/remove quarters and courses as outlined <a href="https://github.com/StanfordCS194/Team3/wiki/Planner">here</a>        |N/A|
+|`Generate Recommendations` button           |Clicking on this button redirects the page to the <a href="https://github.com/StanfordCS194/Team3/wiki/Recommendations">recommendations</a> page.          |N/A|
+|Searchbar           |Users can search for a specific course as outlined <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Bar">here</a>           |N/A|
+|Requirements Checker           |Users can check the general degree requirements their plan fulfills as outlined <a href="https://github.com/StanfordCS194/Team3/wiki/Requirements">here</a>           |N/A|
