@@ -5,9 +5,7 @@ This is what the page looks like when the user first arrives.
 
 ![](https://github.com/StanfordCS194/Team3/blob/main/wiki/searchcourse.png)
 
-
-
-
+<br><br><br>
 
 Once the user clicks the `Add to Academic Plan` button, the following dialog appears.
 
