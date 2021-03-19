@@ -7,11 +7,13 @@ exports.recommendation = functions.https.onCall((data, context) => {
 ...
 }
 ```
-The input data's parameters are as follows: 
+The input `data` parameters are as follows: 
 * `terms: Array<string>`
 * `units: Array<Number>`
 * `reqs: Array<string>`
 * `keywords: string`
+
+The `context` parameter that is also passed in is optional and contains user authentication information. This parameter is unused for our purposes, but read [here] (https://firebase.google.com/docs/functions/callable) for more information.
 
 The parameters are put into a dictionary when the function is called. To test locally, run `firebase functions:shell` at the root of the project (ex `/team3`) and call the function like so: `recommendation({"parameter": [parameter_value1, parameter_value2, ...], "parameter2": "parameter_value"})` Note that multiple parameters are separated by a comma and all parameters need not be passed. 
 
