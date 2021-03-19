@@ -26,3 +26,4 @@ The output file from running the `get_class_data.py` script above.
 
 # Uploading the data
 We use the <a href="https://github.com/StanfordCS194/Team3/wiki/Firebase">Firebase API</a> to upload the outputted YAML file from the previous step.
+## classes_api/upload_to_firebase.py
