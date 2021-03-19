@@ -10,10 +10,10 @@ exports.recommendation = functions.https.onCall((data, context) => {
 The input `data's` is defined as as a dictionary with the following keys and values: 
 ```javascript: 
 {
-  `terms: Array<string>`
-  `units: Array<Number>`
-  `reqs: Array<string>`
-  `keywords: string`
+   terms: Array<string>
+   units: Array<Number>
+   reqs: Array<string>
+   keywords: string
 }
 ```
 
