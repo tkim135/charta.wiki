@@ -6,6 +6,8 @@ Charta has been rapidly-expanding our engineering team, especially since our IPO
 
 ### [explorecourses 1.0.6](https://pypi.org/project/explorecourses/)
 
+This is the ExploreCourses API we used to scrape all of our class data.
+
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Node.js">Node.js</a>
 
 Node.js is a runtime environment that allows Javascript to run outside of the browser.
