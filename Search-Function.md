@@ -1,1 +1,2 @@
-init
+# `src/components/searchbar.tsx`
+
