@@ -15,9 +15,6 @@ Great! You can now access the repository after you set up git.
 
 2. Clone/download the repository by using `git clone https://github.com/StanfordCS194/Team3.git` in your terminal. If you have an SSH key configured, you can use `git clone git@github.com:StanfordCS194/Team3.git` in your terminal. You're all set to begin work on this repository!
 
-
-**NOTE: You can never commit straight to main; you must always create PRs from another branch. The only exception (even then, a strong MAYBE) is when you are adding images for the Wiki page.**
-
 ## Getting up-to-date
 
 When a remote branch is updated, your local branch is not. Thus, it is necessary to fetch the latest changes. To do this, run `git pull origin <branch_name>`. Additionally, you can run `git pull --all` to update all branches. A good rule of thumb is to fetch the latest code whenever you start a new coding session.
@@ -25,6 +22,8 @@ When a remote branch is updated, your local branch is not. Thus, it is necessary
 ## Branches
 
 **Never work** on the main branch; always create a new branch and make changes there. To do this, run `git checkout -b <branch-name>`. Make sure the branch name makes sense to the changes made and that different branches do not have overlapping changes. Once you are done making changes, you can create a pull request. A team member will review the changes and approve or decline the request. 
+
+**Again, do NOT commit straight to main; you must create PRs from another branch. The only exception (even then, a strong MAYBE) is when you are adding images for the Wiki page and if such a change is so minimal that it does not other people's reviews.**
 
 ## Submitting changes
 
