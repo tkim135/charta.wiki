@@ -19,4 +19,4 @@ Yay! This means the operation completed successfully.
 Oh no! This means the API request did not have the appropriate permissions. When doing any of the above actions, make sure that the user is signed in (i.e., uid is valid) and you are accessing the appropriate documents.
 
 ## Status Code 500
-Oh no! This means there was an internal server error. Ensure that the parameters being sent to the cloud function are valid and well-formed. More information about formatting the data can be found <a href="https://github.com/StanfordCS194/Team3/wiki/GenerateRecommendations">here</a>.
+Oh no! This means there was an internal server error. Ensure that the parameters being sent to the cloud function are valid and well-formed. More information on how the data should be formatted can be found <a href="https://github.com/StanfordCS194/Team3/wiki/GenerateRecommendations">here</a>.
