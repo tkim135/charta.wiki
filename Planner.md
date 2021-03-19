@@ -18,5 +18,19 @@ This is a component inside of the Home page where the user can plan courses.
 
 # Functionality 
 
+|Field/Button/View      |Purpose                                                                   |Data  |
+|-----------------------|--------------------------------------------------------------------------|------|
+|"Add quarter" Button   |User can add a quarter to academic plan.                                  |N/A   |
+|"Delete Quarter" Button|User can delete a quarter and the quarter is removed from the planner.    |N/A   |
+|"Add course" Button    |User can add a course to a quarter.                                       |N/A   |
+|Term field             |User selects an academic term.                                            |String|
+|Year field             |User enters a year for their quarter                                      |Int   |
+|"Add" Button           |User confirms the information and the course or quarter is added.         |N/A   |
+|"Cancel" Button        |User cancels the operation and the quarter or course is not added/deleted.|N/A   |
+|"Delete Class" Button  |User can delete a class and the class is remove the quarter.              |N/A   |
+|Course Code field      |User enters the course code for their desired course.                     |String|
+|Units field            |User enters the number of units for the class                             |Int   |
+
+
 
 
