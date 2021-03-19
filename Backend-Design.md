@@ -5,9 +5,9 @@ On this page, you will find an overview of the choices we made in our backend co
 
 ## APIs
 
-### User Authentication (RUBEN)
+### <a href="https://github.com/StanfordCS194/Team3/wiki/User-Authentication" User Authentication (RUBEN)</a>
 
-### Requirements Checker (KENDRA)
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Requirements-Checker-API">Requirements Checker (KENDRA)</a>
 
 ### Recommendations
 We use [firebase cloud functions](https://firebase.google.com/docs/functions) as the query the database and handle parameters passed in by users via the recommendations front-end page. 
