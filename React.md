@@ -25,7 +25,7 @@ This builds a production-ready version of the app. This is only necessary for de
 `npm run build`
 
 
-## Other helpful links
+# Other helpful links
 
 <ul>
 <li><a href="https://reactjs.org/tutorial/tutorial.html">Official React tutorial</a></li>
