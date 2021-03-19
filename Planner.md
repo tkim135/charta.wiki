@@ -4,7 +4,7 @@ This is a component inside of the Home page where the user can plan courses.
 # Preview
 <img src='https://github.com/StanfordCS194/Team3/blob/main/wiki/planner.png'/>
 
-# Functionality 
+
 * Add a quarter: Clicking the `Add a quarter` button will bring up a tile where users can select the term and year for the quarter. On completion, the quarter is added to the planner and is displayed on the main page
 <img src='https://github.com/StanfordCS194/Team3/blob/main/wiki/add_quarter.png'/>
 
@@ -15,4 +15,8 @@ This is a component inside of the Home page where the user can plan courses.
 <img src='https://github.com/StanfordCS194/Team3/blob/main/wiki/add_course.png'/>
 
 * Delete a course: Users can delete a course by clicking the red button by the course in the quarter tile
+
+# Functionality 
+
+
 
