@@ -31,3 +31,7 @@ A python script to convert a YAML file to a JSON file if needed, but was ultimat
 We use the <a href="https://github.com/StanfordCS194/Team3/wiki/Firebase">Firebase API</a> to upload the outputted YAML file from the previous step.
 ## classes_api/upload_to_firebase.py
 The file requires 3 command-line arguments: a path to a `serviceAccountKey.json`, the path to the data file, and the name of the collection to upload to in the database. The difficult step in this case is acquiring a `serviceAccountKey.json` from Firebase, and <a href="https://stackoverflow.com/a/49039675">this StackOverflow answer</a> does a good job explaining how to acquire this file through the Firebase UI.
+
+The `import_data` function then gains the credentials from the `serviceAccountKey.json` through the `credentials.Certificate()` call to Firebase, and the data from the YAML file is loaded to the collection whose names was specified in the command-line argument.
+
+In our specific case, our 12~13 MB of data took around 30 minutes to upload to Firebase through this file.
