@@ -9,7 +9,7 @@ On this page, you will find an overview of the choices we made in our backend co
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Recommendations-API">Recommendations</a>
 
-### Planner (RUBEN)
+### [Planner](https://github.com/StanfordCS194/Team3/wiki/Planner-API)
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Function">Search Function</a>
 
