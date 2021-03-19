@@ -9,5 +9,5 @@ Additionally, on the "About" tab, the user learns that "Charta is the work of so
 
 # Functionality
 
-These are all of the interactive components on the page. 
-
+* Users are able to change their login email and display name 
+* Users can also view a blurb about Charta by clicking on the `About` button
