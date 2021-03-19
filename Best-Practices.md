@@ -12,22 +12,14 @@ In our early days, Charta did not have documentation. But now, as a billion-doll
 - Avoid acronyms, except when well-known and/or cool (i.e., "ACDC")
 
 
-## Documentation Pages
+## Documentation Types
 
-In the frontend design subsection of the Wiki, there are three types of pages: User Authentication, Courses, and Account (ignoring the Theme page).
+- <b>User focused (User Guides, Tutorials)</b>: Learning-oriented, take the user through a series of steps to learn a concept using simple language and images outlining steps.
 
--
+- <b>Design focused (Front-end design documentation)</b>: Understanding-oriented, designed for developers, describe overall big ideas/products.
 
--
+- <b>Software focused (API documentation/software design documents)</b>: Information-oriented, technical/detailed descriptions designed for developers for understanding code.
 
--
-
-## Creating a User Authentication Page
-
-
-## Creating a Course Page
-
-## Creating an Account Page
 
 ## Deleting a Page
 
