@@ -5,13 +5,23 @@ On this page, you will find an overview of the choices we made in our backend co
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/User-Authentication"> User Authentication</a>
 
+This page contains all the APIs related to user authentication.
+
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Requirements-Checker-API">Requirements Checker</a>
+
+This page contains all the APIs related to our Requirements Checker.
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Recommendations-API">Recommendations</a>
 
+This page contains all the APIs related to our course recommendations algorithm.
+
 ### [Planner](https://github.com/StanfordCS194/Team3/wiki/Planner-API)
 
+This page contains all the APIs related to our academic planner.
+
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Function">Search Function</a>
+
+This page contains all the APIs related to searching courses.
 
 ## Database
 
