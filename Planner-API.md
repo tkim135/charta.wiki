@@ -97,7 +97,7 @@ This code creates a new document in a collection with the name of the quarter ("
 
 This removes a class (e.g., CS 194W) in a quarter in a user's academic schedule (planner). Here is how to remove a class from a quarter.
 
-[deleteClass](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/quarter.tsx#L261)
+[deleteCourse()](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/quarter.tsx#L261)
 
 And here is the relevant code.
 
