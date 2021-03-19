@@ -12,11 +12,11 @@ When keywords are not passed as parameters, we simply send the parameters direct
 
 For each of these actions, here are the possible results.
 
-Status Code 200
+## Status Code 200
 Yay! This means the operation completed successfully.
 
-Status Code 403
+## Status Code 403
 Oh no! This means the API request did not have the appropriate permissions. When doing any of the above actions, make sure that the user is signed in (i.e., uid is valid) and you are accessing the appropriate documents.
 
-Status Code 500
+## Status Code 500
 Oh no! This means there was an internal server error. This is an issue with Firebase. Ensure that the parameters being to the sent to the cloud function are valid and well-formed. 
