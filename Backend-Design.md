@@ -5,7 +5,7 @@ On this page, you will find an overview of the choices we made in our backend co
 
 ## APIs
 
-### <a href="https://github.com/StanfordCS194/Team3/wiki/User-Authentication" User Authentication (RUBEN)</a>
+### <a href="https://github.com/StanfordCS194/Team3/wiki/User-Authentication"> User Authentication (RUBEN)</a>
 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Requirements-Checker-API">Requirements Checker (KENDRA)</a>
 
