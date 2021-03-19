@@ -1,1 +1,1 @@
-🙃
+This will the template for all database descriptions.
