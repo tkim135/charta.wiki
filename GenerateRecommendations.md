@@ -7,12 +7,12 @@ exports.recommendation = functions.https.onCall((data, context) => {
 ...
 }
 ```
-To debug, running `firebase functions:shell` will start the function locally. The input data's parameters are as follows: 
+The input data's parameters are as follows: 
 * `terms: Array<string>`
 * `units: Array<Number>`
 * `reqs: Array<string>`
 * `keywords: string`
 
-The parameters are put into a dictionary when the function is called via the shell. To test locally, run the shell command above and call the function like so: `recommendation({"parameter": [parameter_value1, parameter_value2, ...], "parameter2": "parameter_value"})` Note that multiple parameters are separated by a comma and all parameters need not be passed. 
+The parameters are put into a dictionary when the function is called. To test locally, run `firebase functions:shell` at the root of the project (ex `/team3`) and call the function like so: `recommendation({"parameter": [parameter_value1, parameter_value2, ...], "parameter2": "parameter_value"})` Note that multiple parameters are separated by a comma and all parameters need not be passed. 
 
 Read more <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#recommendations">here </a> to find out more about the cloud function's logic.
