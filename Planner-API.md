@@ -1,3 +1,5 @@
+# Overview 
+
 We use APIs provided by Firebase's Cloud Firestore to query our database. The planner API is a collection of these Firebase APIs used to add/delete classes and add/delete quarters. To learn more about Cloud Firestore, go [here](https://firebase.google.com/docs/firestore).
 
 Below is what the planner frontend component looks like. The data in the frontend component is loaded from our database.
