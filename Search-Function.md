@@ -17,6 +17,6 @@ interface SearchBarState {
 Initially in the constructor, the three variables are set to `{open: false, suggestions: [], query: ''}`.
 
 ## `private convertCourseCodeFormat(value: string)`
-The `value` argument in this function is the user's query, and this function converts the user's query to the `{Subject} {Number}` format if the user entered `{Subject}{Number}`. In other words, if the user entered `CS194` without the space, this function will add the space and make the string `CS 194`. This means that the user can input any one of `cs194`, `cs 194`, `CS194`, or `CS 194` as valid queries. (Capitalization is dealt with in `onInputChange`.)
+The `value` argument in this function is the user's query, and this function converts the user's query to the `{Subject} {Number}` format if the user entered `{Subject}{Number}`. In other words, if the user entered `CS194` without the space, this function will add the space and make the string `CS 194`. This means that the user can input any one of `cs194`, `cs 194`, `CS194`, or `CS 194` as valid queries. (Capitalization is dealt with in <a href"=https://github.com/StanfordCS194/Team3/wiki/Search-Function#async-oninputchangeevent-object-value-string">`onInputChange`</a>.)
 
 ## `async onInputChange(event: object, value: string)`
