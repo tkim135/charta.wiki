@@ -9,5 +9,8 @@ Additionally, on the "About" tab, the user learns that "Charta is the work of so
 
 # Functionality
 
-* Users are able to change their login email and display name 
-* Users can also view a blurb about Charta by clicking on the `About` button
+
+|Field/Button/View              |Purpose                                                              |Data|
+|-------------------------------|---------------------------------------------------------------------|----|
+|Email field                    |User enters a new email address                                      |N/A |
+|Display field                  |User enters a new display name.                                      |N/A |
