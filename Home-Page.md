@@ -14,6 +14,7 @@ After courses and quarters have been added, user planners and courses will show 
 ## Functionality
 Users can perform the following actions on this page
 * Edit the planner to add/remove quarters and courses
-* Navigate to the recommendations page
+* Navigate to the recommendations page by clicking the `Generate Recommendations` page
 * Search for a course and navigate to the search results page
+
 * View WAYS requirements along with needed units 
