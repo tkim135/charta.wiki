@@ -9,8 +9,10 @@ When you add Firebase to a React app (using `firebase init`), a few files are cr
 
 If you need to deploy the Charta to production, you must be signed in with your Google account, have the firebase terminal client, and have the proper permissions. For more info, go <a href="https://firebase.google.com/docs/hosting/quickstart">here</a>.
 
-# Other Links
+# Useful Links
 
-
-
+- [Firebase Authentication](https://firebase.google.com/docs/auth/web/password-auth)
+- [Fireabase Cloud Firestore](https://firebase.google.com/docs/firestore)
+- [Firebase Hosting](https://firebase.google.com/docs/hosting)
+- [Firebase Functions](https://firebase.google.com/docs/functions)
 
