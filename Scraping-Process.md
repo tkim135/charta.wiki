@@ -19,4 +19,10 @@ As seen below, there is a check built into this function to catch any parenthese
             course_dict[course.course_id]["Title"] = course.title
 ```
 
-The list of class codes and terms are updated every time the class is seen again in a previously unseen class code or term. One additional thing I should have done but didn't have the foresight to at the time was to update the `Min Units` and `Max Units` also; currently, those values are based on the first time a particular class has been offered, and a small handful of classes have changed their unit counts over the years. 
+The list of class codes and terms are updated every time the class is seen again in a previously unseen class code or term. One additional thing I should have done but didn't have the foresight to at the time was to update the `Min Units` and `Max Units` also; currently, those values are based on the first time a particular class has been offered, and a small handful of classes have changed their unit counts over the years.
+
+## classes_api/course_id_based.yaml
+The output file from running the `get_class_data.py` script above.
+
+# Uploading the data
+We use the <a href="https://github.com/StanfordCS194/Team3/wiki/Firebase">Firebase API</a> to upload the outputted YAML file from the previous step.
