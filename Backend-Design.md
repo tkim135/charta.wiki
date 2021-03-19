@@ -23,7 +23,7 @@ When keywords are not passed as parameters, we simply send the parameters direct
 
 ### Planner (RUBEN)
 
-### Search Function (TONY)
+### <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Function">Search Function</a>
 
 ## Database
 
