@@ -1,5 +1,6 @@
 # Search Function (src/components/searchbar.tsx)
 
+## State Definition and Constructor
 Three variables are useful for maintaining the search bar's state.
 ```javascript
 interface SearchBarState {
@@ -10,3 +11,5 @@ interface SearchBarState {
 ```
 
 Initially in the constructor, the three variables are set to `{open: false, suggestions: [], query: ''}`.
+
+## `private convertCourseCodeFormat(value: string)`
