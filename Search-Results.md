@@ -18,3 +18,5 @@ Once the user clicks the `Add to Academic Plan` button, the following dialog app
 |`Add to Academic Plan` Button|Clicking on this button will make the <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Results-Dialog">dialog to add courses to the planner</a> appear.                   |N/A |
 |`Cancel` button in dialog|Cancels the dialog.                  |N/A |
 |`Add` button in dialog|Adds the course to the planner.                  |N/A |
+|Course code dropdown in dialog|Prompts the user to choose among the options among possible course code(s) (multiple if the course is cross-listed).                  |string of format `{Subject} {Code}` |
+|`Add` button in dialog|Adds the course to the planner.                  |N/A |
