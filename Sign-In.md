@@ -15,4 +15,4 @@ Note: currently there is no "password reset" feature, meaning that users need to
 |Email field                    |User enters their email address linked to their Charta account.      |N/A |
 |Password field                 |User enters their password linked to their Charta account.           |N/A |
 |"Don't have an account?" Button|User will be redirected to the Sign In Page.                         |N/A |
-|"Sign In" Button               |User will be redirected to the home page if credentials are verified.|    |
+|"Sign In" Button               |User will be redirected to the home page if credentials are verified.| N/A   |
