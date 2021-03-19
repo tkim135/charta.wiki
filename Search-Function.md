@@ -1,5 +1,9 @@
 # Search Function (src/components/searchbar.tsx)
 
+The search function of the main search bar in the website's header currently only accepts course codes (ex. `CS 194W`) as inputs, and entering the course title or course description will not lead to any query results. Furthermore, the user's query needs to form an exact match with the course code (ex. `CS 194W` will give a dropdown of query results, but entering the substring `CS 19` will simply return `No options` in the dropdown). This is due to Firebase's lack of native function for substring queries.
+
+Therefore, the `suggestions` array in the `SearchBarState` defined below will often have at most 1 value (since there is often only one matching course with a particular course code). The exception occurs when a single course code has been used by multiple courses over the years (ex. `ME 104` returns 2 suggestions in the dropdown, from which the user has to select one).
+
 ## State Definition and Constructor
 Three variables are useful for maintaining the search bar's state.
 ```javascript
