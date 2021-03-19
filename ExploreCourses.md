@@ -1,5 +1,5 @@
 # Overview 
-This is a Python API for scraping Stanford's Explore Courses site.
+This is a Python API for scraping Stanford's Explore Courses site. We used this to scrape all of our class data for our database.
 
 
 # Installation
