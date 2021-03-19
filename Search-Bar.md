@@ -7,5 +7,11 @@ This is the initial look of the search bar when the user has not clicked on or s
 
 Every new character that the user types leads to querying the database for a matching course code. Because the query as currently is does not match a course code, the dropdown menu expands saying `No options`.
 <img src="https://github.com/StanfordCS194/Team3/blob/main/wiki/searchbar_nooptions.png" width=600>
+
+When there is an exact match found, the dropdown menu then displays information about the course.
 <img src="https://github.com/StanfordCS194/Team3/blob/main/wiki/searchbar_dropdown.png" width=600>
+
+You can also click the arrow on the right to minimize the dropdown menu.
 <img src="https://github.com/StanfordCS194/Team3/blob/main/wiki/searchbar_dismiss.png" width=600>
+
+# Functionality
