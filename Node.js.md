@@ -1,7 +1,8 @@
+# Overview
 Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. In other words, it allows you to run Javascript outside of the browser. There are a number of reasons why this is cool, but one of the biggest is that it means we can use Javascript in the frontend (through React) and in the backend.
 
 
-## Setup
+# Getting started
 1. If you do not have Node.js installed, you can get it <a href="https://nodejs.org/en/download/">here</a>.
 
 2. Follow the platform-specific instructions for setting up Node on your machine.
@@ -13,7 +14,7 @@ Installing Node.js will also install the Node Package Manager (NPM). NPM is a wa
 
 
 
-## Useful links
+# Useful links
 
 <ul>
 <li><a href="https://nodejs.org/en/">Node.js documentation</a></li>
