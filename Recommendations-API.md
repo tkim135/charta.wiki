@@ -8,3 +8,4 @@ When keywords are not passed as parameters, we simply send the parameters direct
 
 <img src="https://github.com/StanfordCS194/Team3/raw/main/wiki/recommender_data_flow.png">
 
+# Status Codes and Errors
