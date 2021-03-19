@@ -18,7 +18,7 @@ This model describes a `User`, i.e., the representation of a user in our databas
 
 ## Recommendations 
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#recommendations"> Generate Recommendations </a>
-Represents an instance of our recommender cloud function. This is an `https.onCall` function that is triggered by the front-end of the app. It  is used to pass data between the recommendation front-end and the back-end. It also handles parsing the data passed to the recommender and forwards it to the classes database. To ensure the cloud function works as expected, run `firebase deploy --only functions` to ensure at the root folder of this project (`/team3`). This ensures the function is ready to be called (this will take about 5 minutes). The function should be redeployed any time the cloud function's logic is changed. 
+Represents an instance of our recommender cloud function. This is an `https.onCall` function that is triggered by the front-end of the app. It  is used to pass data between the recommendation front-end and the back-end. It also handles parsing the data passed to the recommender and forwards it to the classes database. To ensure the cloud function works as expected, run `firebase deploy --only functions` at the root folder of this project (ex: `/team3`). This ensures the function is ready to be called (this will take about 5 minutes). The function should be redeployed any time the cloud function's logic is changed. 
 
 To debug, running `firebase functions:shell` will start the function locally. The input data's parameters are as follows: 
 * `terms: Array<string>`
