@@ -1,7 +1,7 @@
 # Downloading the data
 We use the <a href="https://github.com/StanfordCS194/Team3/wiki/ExploreCourses">ExploreCourses API</a> to download all relevant course data.
 ## classes_api/get_class_data.py
-After establishing a `CourseConnection()` to connect to the ExploreCourses API, we initialize a `course_dict` that will become our YAML file. We download the past 5 years' worth of class data, and it takes around 400 seconds to loop through all years, schools (SoE, H&S, etc.), departments, and classes.
+After establishing a `CourseConnection()` to connect to the ExploreCourses API, we initialize a `course_dict` that will become our YAML file. We download the past 5 years' worth of class data, and it takes around 460 seconds to loop through all years, schools (SoE, H&S, etc.), departments, and classes.
 
 ### `populate_course_dict` function
 The `populate_course_dict` function populates the `course_dict` with the <a href="https://github.com/StanfordCS194/Team3/wiki/Classes-Collection">dictionary format that we eventually see in the database itself</a>. Note that this format means that the unique identifier of courses at the highest level is the 6-digit course IDs (eg. `100659`, and not codes like `ORALCOMM 117`). The reason for this is that cross-listed classes would result in duplicated courses if course codes were the keys, but would not result in duplicated courses if these 6-digit course IDs are the keys.
@@ -30,3 +30,4 @@ A python script to convert a YAML file to a JSON file if needed, but was ultimat
 # Uploading the data
 We use the <a href="https://github.com/StanfordCS194/Team3/wiki/Firebase">Firebase API</a> to upload the outputted YAML file from the previous step.
 ## classes_api/upload_to_firebase.py
+The file requires 3 command-line arguments: a path to a `serviceAccountKey.json`, the path to the data file, and the name of the collection to upload to in the database. The difficult step in this case is acquiring a `serviceAccountKey.json` from Firebase, and <a href="https://stackoverflow.com/questions/44626919/where-is-or-what-is-the-serviceaccountkey-json-is-the-node-js-sample-of-firebase">this article</a> does a good job explaining how to acquire this file.
