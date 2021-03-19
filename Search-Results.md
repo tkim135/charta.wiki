@@ -2,11 +2,15 @@
 This is the main screen of any search result for a class. Beyond these features outlined within the course card below, you have the option to use the <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Bar">search bar</a> to search for more courses again.
 # Preview
 This is what the page looks like when the user first arrives.
+
 ![](https://github.com/StanfordCS194/Team3/blob/main/wiki/searchcourse.png)
 
-<br>
+
+
+
 
 Once the user clicks the `Add to Academic Plan` button, the following dialog appears.
+
 ![](https://github.com/StanfordCS194/Team3/blob/main/wiki/searchresults_dialog.png)
 # Functionality
 |Field/Button/View              |Purpose                                                              |Data|
