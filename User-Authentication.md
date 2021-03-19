@@ -8,13 +8,21 @@ Here are the three actions supported by our user authentication API.
 
 This signs in a user, allowing them to use the Charta app. We use Firebase Auth's `signInWithEmailAndPassword()`. This API requires a valid email (string) and password (string greater than six characters). If there is an issue with credentials (wrong password, badly formatted email), an error is thrown.
 
+[Here](https://firebase.google.com/docs/auth/web/password-auth) is the Firebase documentation on signInWithEmailAndPassword().
+
 ## Create User
 
 This creates a user. We use Firebase Auth's createUserWithEmailAndPassword(). This API requires a valid email (string) and password (string greater than six characters). If there is an issue with credentials (wrong password, badly formatted email), an error is thrown.
 
+
+[Here](https://firebase.google.com/docs/auth/web/password-auth) is the Firebase documentation on createUserWithEmailAndPassword().
+
+
 ## Sign Out
 
 This signs out a user. We use Firebase Auth's signOut(). This API has no parameters.
+
+[Here](https://firebase.google.com/docs/auth/web/password-auth) is the Firebase documentation on signOut().
 
 
 # Status Codes and Errors
