@@ -22,5 +22,7 @@ In Firebase, we divide up our data into two large **collections**: _classes_ (da
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Classes-Collection">Classes Collection</a>
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Users-Collection">Users Collection</a>
 
+<br><br>
+
 Read this following article to learn about how our data was scraped and uploaded to the database.
 ### <a href="https://github.com/StanfordCS194/Team3/wiki/Scraping-Process">Scraping Process</a>
