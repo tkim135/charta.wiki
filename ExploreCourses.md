@@ -27,6 +27,6 @@ Type the following command in terminal to install:
 `pip install explorecourses`
 
 
-# Other links
+# Useful links
 
 - <a href="https://pypi.org/project/explorecourses/">PIP page</a>
