@@ -4,7 +4,7 @@ Charta has been rapidly-expanding our engineering team, especially since our IPO
 
 ## Tools
 
-### [explorecourses 1.0.6](https://pypi.org/project/explorecourses/)
+### [ExploreCourses Python Package](https://github.com/StanfordCS194/Team3/wiki/ExploreCourses)
 
 This is the ExploreCourses API we used to scrape all of our class data.
 
