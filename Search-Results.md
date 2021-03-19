@@ -16,3 +16,5 @@ Once the user clicks the `Add to Academic Plan` button, the following dialog app
 |Expand more arrow on the right side of the `Terms Offered` box                   |User can expand or minimize the list of the course's offered terms.      |N/A|
 |`Find Study Groups` button                 |Clicking on this button redirects the page to the corresponding <a href="https://github.com/StanfordCS194/Team3/wiki/Study-Groups">study groups</a> page.          |N/A|
 |`Add to Academic Plan` Button|Clicking on this button will make the <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Results-Dialog">dialog to add courses to the planner</a> appear.                   |N/A |
+|`Cancel` button in dialog|Cancels the dialog.                  |N/A |
+|`Add` button in dialog|Adds the course to the planner.                  |N/A |
