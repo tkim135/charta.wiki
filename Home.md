@@ -17,6 +17,12 @@ Welcome to the Charta wiki! This page outlines our development process, onboardi
 <li><a href="https://github.com/StanfordCS194/Team3/wiki/Developer-Onboarding-and-Environment-Setup#documentation">Documentation</a></li>
 </ul>
 <h4><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process">Design Process</a></h4>
+<ul>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process#Brainstorming">Brainstorming</li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process#Needfinding">Needfinding</li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process#Needfinding">Translating into code</li>
+<li><a href="https://github.com/StanfordCS194/Team3/wiki/Design-Process#Feedback">Feedback</li>
+</ul>
 <h4>
 <a href="https://github.com/StanfordCS194/Team3/wiki/Frontend-Design">Frontend Design</a>
 </h4>
