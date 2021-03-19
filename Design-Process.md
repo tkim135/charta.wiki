@@ -26,7 +26,12 @@ Thus, we wanted to create a class recommendation system based on reviews for stu
 
 From all of this work, we needed to prioritize certain features and functionality, as we had deadlines (the midpoint demo and final demo). We identified "base goals" — features that were core to our app and needed to be finished by the final demo — and "stretch goals" — features that  were nice to have, but not strictly necessary. We did this as we wanted to make sure we had everything done by the deadlines but still had challenged ourselves.
 
+We prototyped designs for our application/UI multiple times, revising throughout the process
+
+- <a href="https://www.figma.com/file/3jHJb80mh8rTZUOPnJICDP/Charta-Design">Design v1</a>    
+- <a href="https://www.figma.com/file/6AT8Kwmv2hTSRAnte1j1q8/Design-v2">Design v2</a>    
+- <a href="https://www.figma.com/file/TRjaNWPODPM9rvQ56wc6SE/Feature-UI?node-id=0%3A1">Feature UI</a>    
+
 ## Feedback
 
 An important part of the midpoint demo was to receive feedback from our peers. We had a range of comments, ranging from UI/UX feedback to functionality such as the "Study Partners" feature. For our final demo, we incorporated this as much as possible into our app.
-
