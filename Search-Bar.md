@@ -15,3 +15,9 @@ You can also click the arrow on the right to minimize the dropdown menu.
 <img src="https://github.com/StanfordCS194/Team3/blob/main/wiki/searchbar_dismiss.png" width=600>
 
 # Functionality
+|Field/Button/View              |Purpose                                                              |Data|
+|-------------------------------|---------------------------------------------------------------------|----|
+|Query text field                 |User enters their course code query.      |A format along the lines of `{Subject} {Code}`. Space between subject and code is optional, and capitalization is optional. |
+|Expand more arrow              |User can click the arrow depending on whether they want to see the dropdown or not.          |N/A|
+|"Don't have an account?" Button|User will be redirected to the Sign In Page.                         |N/A |
+|"Sign In" Button               |User will be redirected to the home page if credentials are verified.| N/A   |
