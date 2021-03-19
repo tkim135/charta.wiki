@@ -19,5 +19,4 @@ You can also click the arrow on the right to minimize the dropdown menu.
 |-------------------------------|---------------------------------------------------------------------|----|
 |Query text field                 |User enters their course code query.      |A format along the lines of `{Subject} {Code}`. Space between subject and code is optional, and capitalization is optional. |
 |Expand more arrow              |User can click the arrow depending on whether they want to see the dropdown or not.          |N/A|
-|"Don't have an account?" Button|User will be redirected to the Sign In Page.                         |N/A |
-|"Sign In" Button               |User will be redirected to the home page if credentials are verified.| N/A   |
+|Autocomplete Dropdown Menu|Shows the information about course code, title, and description, and user can click on the dropdown item if the match is valid.                         |N/A |
