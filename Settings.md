@@ -14,3 +14,5 @@ Additionally, on the "About" tab, the user learns that "Charta is the work of so
 |-------------------------------|---------------------------------------------------------------------|----|
 |Email field                    |User enters a new email address                                      |N/A |
 |Display field                  |User enters a new display name.                                      |N/A |
+|"Save" Button                  |User clicks to save edits.                                      |N/A |
+|About tab                  |User clicks to toggle the tab and see info about our Team.                                      |N/A |
