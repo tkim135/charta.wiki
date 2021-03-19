@@ -13,7 +13,7 @@ The input `data` parameters are as follows:
 * `reqs: Array<string>`
 * `keywords: string`
 
-The `context` parameter that is also passed in is optional and contains user authentication information. This parameter is unused for our purposes, but read [here] (https://firebase.google.com/docs/functions/callable) for more information.
+The `context` parameter that is also passed in is optional and contains user authentication information. This parameter is unused for our purposes, but read (https://firebase.google.com/docs/functions/callable) [here] for more information.
 
 The parameters are put into a dictionary when the function is called. To test locally, run `firebase functions:shell` at the root of the project (ex `/team3`) and call the function like so: `recommendation({"parameter": [parameter_value1, parameter_value2, ...], "parameter2": "parameter_value"})` Note that multiple parameters are separated by a comma and all parameters need not be passed. 
 
