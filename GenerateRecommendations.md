@@ -19,6 +19,6 @@ The input `data's` is defined as as a dictionary with the following keys and val
 
 The `context` parameter that is also passed in is optional and contains user authentication information. This parameter is unused for our purposes, but read  <a href="https://firebase.google.com/docs/functions/callable">here</a> for more information.
 
-To test locally, run `firebase functions:shell` at the root of the project (ex `/team3`) and call the function like so: `recommendation({"parameter": [parameter_value1, parameter_value2, ...], "parameter2": "parameter_value"})`, where `data = "parameter": [parameter_value1, parameter_value2, ...], "parameter2": "parameter_value"}`. Note that multiple key-value pairs are separated by a comma and all `data` keys need not be passed. 
+To test locally, run `firebase functions:shell` at the root of the project (ex `/team3`) and call the function like so: `recommendation({"parameter": [parameter_value1, parameter_value2, ...], "parameter2": "parameter_value"})`, where `data = {"parameter": [parameter_value1, parameter_value2, ...], "parameter2": "parameter_value"}`. Note that multiple key-value pairs are separated by a comma and all `data` keys need not be passed. 
 
 Read more <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#recommendations">here </a> to find out more about the cloud function's logic.
