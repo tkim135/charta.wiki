@@ -1,5 +1,5 @@
 ## Overview
-This is the first page users see after signing up or signing in. 
+After signing in or signing up, this is the page users are directed to.
 
 ## Preview
 Before adding courses and quarters, users see a blank planner: 
