@@ -1,6 +1,6 @@
 # Overview 
 
-We use APIs provided by Firebase's Cloud Firestore to query our database. The planner API is a collection of these Firebase APIs used to add/delete classes and add/delete quarters. To learn more about Cloud Firestore, go [here](https://firebase.google.com/docs/firestore).
+We use APIs provided by Firebase's Cloud Firestore to query our database. The planner API is a collection of these Firebase APIs used to add/delete classes and add/delete quarters. To learn more about Cloud Firestore, go [here](https://firebase.google.com/docs/firestore). Please read up on how [database](https://github.com/StanfordCS194/Team3/wiki/Backend-Design#database) works before continuing
 
 Below is what the planner frontend component looks like. The data in the frontend component is loaded from our database.
 
@@ -43,6 +43,8 @@ This removes a quarter (e.g., Spring 2021) to a user's academic schedule (planne
 
 [deleteQuarter()](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/planner.tsx#L210)
 
+And here is the relevant code chunk in deleteQuarter()
+
 ```javascript
 
 const db = firebase.firestore();
@@ -60,17 +62,58 @@ this.deleteCollection(`users/${uid}/${quarter}`);
 
 ```
 
+This code is updating the user data in two places: the quarters array (an array of strings) and the quarters collection.
 
 ## Add Class
 
-This adds a class (e.g., CS 194W) to a quarter in a user's academic schedule (planner).
+This adds a class (e.g., CS 194W) to a quarter in a user's academic schedule (planner). Here is how to add a class to quarter.
+
+[addCourse()](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/quarter.tsx#L197)
+
+And here is the relevant code chunk.
+
+```javascript
+
+const db = firebase.firestore();
+let uid = firebase.auth().currentUser?.uid;
+
+// more code
+
+db.collection(`users/${uid}/${this.props.name}`).doc(courseId).set({
+            "units": this.state.newUnits,
+            "ways": this.state.newWays,
+            "grade": this.state.newGrade,
+            "reason": this.state.newReason,
+            "id": courseId,
+            "title": courseTitle,
+            "code": this.state.newCode
+        })
+```
+
+This code creates a new document in a collection with the name of the quarter ("Spring 2021") and the document name with the name of the couse. The fields in the document are the data for the course.
 
 
 ## Delete Class
 
-This removes a class (e.g., CS 194W) in a quarter in a user's academic schedule (planner).
+This removes a class (e.g., CS 194W) in a quarter in a user's academic schedule (planner). Here is how to remove a class from a quarter.
 
+[deleteClass](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/quarter.tsx#L261)
 
+And here is the relevant code.
+
+```javascript
+ 
+const db = firebase.firestore();
+
+// more code
+
+let uid = firebase.auth().currentUser?.uid;
+
+// deletes the document /users/{uid}/{quarter}/{courseId}
+
+db.collection(`users/${uid}/${this.props.name}`).doc(courseId).delete()
+
+```
 
 # Status Codes and Errors
 
@@ -89,7 +132,7 @@ Oh no! This means the API request did not have the appropriate permissions. When
 
 ### Status Code 500
 
-Oh no! This means there was an internal server error. This is an issue with Firebase.
+Oh no! This means there was an internal server error. This is an issue with Firebase. Please make sure your data is valid.
 
 
 
