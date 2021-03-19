@@ -115,6 +115,7 @@ db.collection(`users/${uid}/${this.props.name}`).doc(courseId).delete()
 
 ```
 
+
 # Status Codes and Errors
 
 For each of these actions, here are the possible results.
