@@ -13,7 +13,7 @@ To create an account, you need a valid Stanford email and a password of at least
 |Field/Button/View        |Purpose                                                         |Data                                                    |
 |-------------------------|----------------------------------------------------------------|--------------------------------------------------------|
 |First name field         |User sets their first name.                                     |String                                                  |
-|Email field              |User sets their email address.                                  |String formatted as email address                       |
+|Email field              |User sets their email address.                                  |String formatted as a Stanford email address                       |
 |Password field           |User sets their password                                        |String; at least six characters                         |
 |Confirm password field   |User sets their password again for confirmation                 |String; at least six characters; matching password field|
 |"Sign Up" Button         |User confirms their information and account is created on click.|N/A                                                     |
