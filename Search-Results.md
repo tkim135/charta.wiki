@@ -3,7 +3,7 @@ This is the main screen of any search result for a class. Beyond these features 
 # Preview
 This is what the page looks like when the user first arrives.
 
-<img src="https://github.com/StanfordCS194/Team3/blob/main/wiki/searchcourse.png" width=900>
+<img src="https://github.com/StanfordCS194/Team3/blob/main/wiki/searchcourse.png" width=600>
 
 <br><br><br>
 
