@@ -16,6 +16,8 @@ for school in connect.get_schools(year):
             print(course)
 ```
 
+The specific ways that we modified this code to scrape all course data is outlined in this <a href="https://github.com/StanfordCS194/Team3/wiki/Scraping-Process">page</a>.
+
 
 # Installation
 Type the following command in terminal to install:
