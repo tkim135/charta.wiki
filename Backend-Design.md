@@ -3,23 +3,23 @@ On this page, you will find an overview of the choices we made in our backend co
 
 ## APIs
 
-### <a href="https://github.com/StanfordCS194/Team3/wiki/User-Authentication"> User Authentication</a>
+### <a href="https://github.com/tkim135/charta/wiki/User-Authentication"> User Authentication</a>
 
 This page contains all the APIs related to user authentication.
 
-### <a href="https://github.com/StanfordCS194/Team3/wiki/Requirements-Checker-API">Requirements Checker</a>
+### <a href="https://github.com/tkim135/charta/wiki/Requirements-Checker-API">Requirements Checker</a>
 
 This page contains all the APIs related to our Requirements Checker.
 
-### <a href="https://github.com/StanfordCS194/Team3/wiki/Recommendations-API">Recommendations</a>
+### <a href="https://github.com/tkim135/charta/wiki/Recommendations-API">Recommendations</a>
 
 This page contains all the APIs related to our course recommendations algorithm.
 
-### [Planner](https://github.com/StanfordCS194/Team3/wiki/Planner-API)
+### [Planner](https://github.com/tkim135/charta/wiki/Planner-API)
 
 This page contains all the APIs related to our academic planner.
 
-### <a href="https://github.com/StanfordCS194/Team3/wiki/Search-Function">Search Function</a>
+### <a href="https://github.com/tkim135/charta/wiki/Search-Function">Search Function</a>
 
 This page contains all the APIs related to searching courses.
 
@@ -29,10 +29,10 @@ Our database is made using [Firebase](https://firebase.google.com/?gclid=Cj0KCQi
 
 In Firebase, we divide up our data into two large **collections**: _classes_ (data of all classes from 2016-2017 to 2020-2021) and _users_ (saved data of users). Click the links below to see more information about the two collections.
 
-### <a href="https://github.com/StanfordCS194/Team3/wiki/Classes-Collection">Classes Collection</a>
-### <a href="https://github.com/StanfordCS194/Team3/wiki/Users-Collection">Users Collection</a>
+### <a href="https://github.com/tkim135/charta/wiki/Classes-Collection">Classes Collection</a>
+### <a href="https://github.com/tkim135/charta/wiki/Users-Collection">Users Collection</a>
 
 <br>
 
 Read this following article to learn about how our data was scraped and uploaded to the database.
-### <a href="https://github.com/StanfordCS194/Team3/wiki/Scraping-Process">Scraping Process</a>
+### <a href="https://github.com/tkim135/charta/wiki/Scraping-Process">Scraping Process</a>
