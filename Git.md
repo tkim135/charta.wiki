@@ -13,7 +13,7 @@ Great! You can now access the repository after you set up git.
 - Windows: <a href="https://git-scm.com/download/win">Download Git here</a>
 - Linux: If you are on a Fedora, try `sudo dnf install git-all` in your terminal. If you are on a Debian-based distribution such as Ubuntu, try `sudo apt install git-all` in your terminal.
 
-2. Clone/download the repository by using `git clone https://github.com/StanfordCS194/Team3.git` in your terminal. If you have an SSH key configured, you can use `git clone git@github.com:StanfordCS194/Team3.git` in your terminal. You're all set to begin work on this repository!
+2. Clone/download the repository by using `git clone https://github.com/tkim135/charta.git` in your terminal. If you have an SSH key configured, you can use `git clone git@github.com:tkim135/charta.git` in your terminal. You're all set to begin work on this repository!
 
 ## Getting up-to-date
 
@@ -29,10 +29,9 @@ When a remote branch is updated, your local branch is not. Thus, it is necessary
 
 At Charta, our standard process of submitting changes is as follows: 
 
-1. Add changes to individual files by using `git add --patch``. This will help prevent unintentionally committing files, like .DS_Store.
-
+1. Add changes to individual files by using `git add --patch`. This will help prevent unintentionally committing files, like .DS_Store.
 2. Commit the changes using `git commit -m <message>`. The message needs to make sense and be succinct.
 
-3. Push the changes to remote using `git push origin. 
+3. Push the changes to remote using `git push origin`. 
 
 4. [OPTIONAL] If you are ready for the code to be merged, create a pull request on Github and a team member will approve or decline your request.

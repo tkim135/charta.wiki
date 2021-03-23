@@ -5,7 +5,7 @@ To create an account, you need a valid Stanford email and a password of at least
 
 
 # Preview
-![Sign up page](https://github.com/StanfordCS194/Team3/blob/main/wiki/signup.png)
+![Sign up page](https://github.com/tkim135/charta/blob/main/wiki/signup.png)
 
 
 # Functionality

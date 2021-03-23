@@ -5,7 +5,7 @@ React is a great frontend Javascript framework. We use React for our Charta webs
 
 There are several ways to get started with React, but here is what we like best at Charta.
 
-1. Install NodeJS and NPM (see [here](https://github.com/StanfordCS194/Team3/wiki/Node.js))
+1. Install NodeJS and NPM (see [here](https://github.com/tkim135/charta/wiki/Node.js))
 2. Install the create-react-app `npm install -g create-react-app`
 
 # Running the app

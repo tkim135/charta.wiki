@@ -5,7 +5,7 @@ Note: currently there is no "password reset" feature, meaning that users need to
 
 # Preview
 
-![Sign In page](https://github.com/StanfordCS194/Team3/blob/main/wiki/signin.png)
+![Sign In page](https://github.com/tkim135/charta/blob/main/wiki/signin.png)
 
 
 # Functionality

@@ -3,7 +3,7 @@ Once a user goes to our homepage at https://charta-14a8f.web.app, they will be g
 
 
 # Preview
-![Landing page](https://github.com/StanfordCS194/Team3/blob/main/wiki/Landing.png)
+![Landing page](https://github.com/tkim135/charta/blob/main/wiki/Landing.png)
 
 
 # Functionality

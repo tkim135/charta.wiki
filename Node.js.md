@@ -10,7 +10,7 @@ Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. In other
 
 ## Using Node.js and NPM
 
-Installing Node.js will also install the Node Package Manager (NPM). NPM is a way to install Javascript packages. When setting up the React app, you will need to use various `npm` commands, such as `npm install`. (To learn more, see the <a href="https://github.com/StanfordCS194/Team3/wiki/React">React page<a/>)
+Installing Node.js will also install the Node Package Manager (NPM). NPM is a way to install Javascript packages. When setting up the React app, you will need to use various `npm` commands, such as `npm install`. (To learn more, see the <a href="https://github.com/tkim135/charta/wiki/React">React page<a/>)
 
 
 

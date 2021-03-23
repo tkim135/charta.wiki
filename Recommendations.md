@@ -3,7 +3,7 @@
 This is the page where users can find recommendations based on keywords, terms, or GER requirements. 
 
 # Preview
-<img src="https://github.com/StanfordCS194/Team3/raw/main/wiki/courserecommendations.png">
+<img src="https://github.com/tkim135/charta/raw/main/wiki/courserecommendations.png">
 
 # Functionality 
 There are two main ways to interact with this page.

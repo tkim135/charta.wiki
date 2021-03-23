@@ -1,10 +1,10 @@
 # Overview 
 
-We use APIs provided by Firebase's Cloud Firestore to query our database. The planner API is a collection of these Firebase APIs used to add/delete classes and add/delete quarters. To learn more about Cloud Firestore, go [here](https://firebase.google.com/docs/firestore). Please read up on how [database](https://github.com/StanfordCS194/Team3/wiki/Backend-Design#database) works before continuing
+We use APIs provided by Firebase's Cloud Firestore to query our database. The planner API is a collection of these Firebase APIs used to add/delete classes and add/delete quarters. To learn more about Cloud Firestore, go [here](https://firebase.google.com/docs/firestore). Please read up on how [database](https://github.com/tkim135/charta/wiki/Backend-Design#database) works before continuing
 
 Below is what the planner frontend component looks like. The data in the frontend component is loaded from our database.
 
-<img src='https://github.com/StanfordCS194/Team3/blob/main/wiki/planner.png'/>
+<img src='https://github.com/tkim135/charta/blob/main/wiki/planner.png'/>
 
 Here are the four actions supported by the planner API.
 
@@ -13,7 +13,7 @@ Here are the four actions supported by the planner API.
 
 This adds a quarter (e.g., Spring 2021) to a user's academic schedule (planner). Here is how we add a new quarter for a user.
 
-[addQuarter()](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/planner.tsx#L237)
+[addQuarter()](https://github.com/tkim135/charta/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/planner.tsx#L237)
 
 And here is the relevant code chunk in addQuarter()
 
@@ -41,7 +41,7 @@ The uid is a unique identifier for each user. Because it is necessary to add at 
 
 This removes a quarter (e.g., Spring 2021) to a user's academic schedule (planner). Here is how a remove a quarter for a user.
 
-[deleteQuarter()](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/planner.tsx#L210)
+[deleteQuarter()](https://github.com/tkim135/charta/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/planner.tsx#L210)
 
 And here is the relevant code chunk in deleteQuarter()
 
@@ -68,7 +68,7 @@ This code is updating the user data in two places: the quarters array (an array 
 
 This adds a class (e.g., CS 194W) to a quarter in a user's academic schedule (planner). Here is how to add a class to quarter.
 
-[addCourse()](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/quarter.tsx#L197)
+[addCourse()](https://github.com/tkim135/charta/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/quarter.tsx#L197)
 
 And here is the relevant code chunk in `addCourse()`
 
@@ -97,7 +97,7 @@ This code creates a new document in a collection with the name of the quarter ("
 
 This removes a class (e.g., CS 194W) in a quarter in a user's academic schedule (planner). Here is how to remove a class from a quarter.
 
-[deleteCourse()](https://github.com/StanfordCS194/Team3/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/quarter.tsx#L261)
+[deleteCourse()](https://github.com/tkim135/charta/blob/7810602e699978f87b4268910875beb4aaed536f/charta/src/components/quarter.tsx#L261)
 
 And here is the relevant code chunk in `deleteCourse()`.
 

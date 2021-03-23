@@ -4,12 +4,12 @@ Here are the logo and color standards for the Charta app. When developing, pleas
 
 This is our beloved logo with our brandname.
 
-![Charta Logo](https://github.com/StanfordCS194/Team3/blob/main/Logo.png)
+![Charta Logo](https://github.com/tkim135/charta/blob/main/Logo.png)
 
 
 Here is our logo without our name:
 
-![Charta Logo](https://github.com/StanfordCS194/Team3/blob/main/charta/src/images/circle194logo.png)
+![Charta Logo](https://github.com/tkim135/charta/blob/main/charta/src/images/circle194logo.png)
 
 
 ## Colors

@@ -5,4 +5,4 @@ When a user signs in or creates an account, a [Firebase User](https://firebase.g
 We use the provided Firebase User class for several reasons. First, it is automatically integrated with Firebase Authentication. For example, calling `signInWithEmailAndPassword()` returns a Firebase User. Additionally, Firebase User has a security level that would be hard to replicate.
 
 
-To learn more, see the <a href="https://github.com/StanfordCS194/Team3/wiki/Backend-Design#database">Database</a> page, or specifically the <a href="https://github.com/StanfordCS194/Team3/wiki/Users-Collection">Users Collection</a> sub-page within.
+To learn more, see the <a href="https://github.com/tkim135/charta/wiki/Backend-Design#database">Database</a> page, or specifically the <a href="https://github.com/tkim135/charta/wiki/Users-Collection">Users Collection</a> sub-page within.

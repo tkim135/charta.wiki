@@ -5,7 +5,7 @@ Additionally, on the "About" tab, the user learns that "Charta is the work of so
 
 # Preview
 
-![Settings page](https://github.com/StanfordCS194/Team3/blob/main/wiki/settings.png)
+![Settings page](https://github.com/tkim135/charta/blob/main/wiki/settings.png)
 
 # Functionality
 

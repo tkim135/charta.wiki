@@ -16,7 +16,7 @@ for school in connect.get_schools(year):
             print(course)
 ```
 
-The specific ways that we modified this code to scrape all course data is outlined in this <a href="https://github.com/StanfordCS194/Team3/wiki/Scraping-Process">page</a>.
+The specific ways that we modified this code to scrape all course data is outlined in this <a href="https://github.com/tkim135/charta/wiki/Scraping-Process">page</a>.
 
 Also useful to our project was the data structure format of the `Course` class described in this <a href="https://github.com/jeremyephron/explore-courses-api/blob/master/explorecourses/classes.py#L374">file of the ExploreCourses API source code</a>, through which we were able to access fields such as minimum and maximum units, the General Education Requirements, etc.
 
